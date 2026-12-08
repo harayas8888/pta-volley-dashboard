@@ -5,7 +5,7 @@ PTAバレーのメンバーが、LINEで共有したURLからスマホ・PCで *
 
 - 画面: 全体分析 / 自チーム分析 / 他校分析(学校はドロップダウンで切替)
 - 技術: React 18 + Vite + Recharts(グラフ)/ Python 3 + openpyxl(Excel→JSON変換)
-- 公開: Netlify(ログイン不要の閲覧のみ)
+- 公開: GitHub Pages(ログイン不要の閲覧のみ、GitHub Actionsで自動デプロイ)
 - 学校名・数値はすべて `public/data/*.json` にあり、プログラムには書いていません。**学校が増えてもJSONを更新するだけ**で画面に反映されます。
 
 ---
@@ -40,9 +40,11 @@ npm run preview      # ビルド結果の確認
    - `scripts/excel_to_json/out/memo_review.txt` → **公開前に傾向メモを必ず目視確認**(人名らしい表現は★で表示)。
 5. `public/data/` のJSONが更新されます。
 6. GitHubへ反映する(`git add public/data && git commit -m "データ更新" && git push`)。
-7. Netlifyが自動でビルド・公開します(1〜2分)。
+7. `main` ブランチへプッシュすると、GitHub Actionsが自動でビルド・公開します(数分かかる場合があります)。
 
-詳しくは [docs/UPDATE_GUIDE.md](docs/UPDATE_GUIDE.md)、GitHub/Netlifyの手順は [docs/GITHUB_NETLIFY.md](docs/GITHUB_NETLIFY.md)、JSONの構造は [docs/DATA_SCHEMA.md](docs/DATA_SCHEMA.md) を参照してください。
+初回のみ、GitHubリポジトリの **Settings → Pages → Build and deployment → Source** で **GitHub Actions** を選択してください。公開URLは `https://<GitHubユーザー名>.github.io/pta-volley-dashboard/` です。
+
+詳しくは [docs/UPDATE_GUIDE.md](docs/UPDATE_GUIDE.md)、JSONの構造は [docs/DATA_SCHEMA.md](docs/DATA_SCHEMA.md) を参照してください。
 
 ## 3. フォルダ構成
 
@@ -62,10 +64,10 @@ npm run preview      # ビルド結果の確認
 │   ├─ hooks/                     useDashboardData(JSON読込), useHashRoute(URL #/overall など)
 │   ├─ utils/                     format(数値表示), colors(ヒートマップ色), labels(レーダー項目名の改行)
 │   └─ styles/app.css             デザイン(ホワイト基調 + ネイビー/ブルー/オレンジ)
-├─ docs/                          DATA_SCHEMA / UPDATE_GUIDE / GITHUB_NETLIFY
+├─ docs/                          DATA_SCHEMA / UPDATE_GUIDE
 ├─ data-source/                   元のExcelを置く場所(GitHubには上げない: .gitignore済み)
 ├─ index.html                     タイトル・OGP設定
-└─ netlify.toml                   Netlify設定
+└─ .github/workflows/deploy.yml   GitHub Pagesへの自動デプロイ設定
 ```
 
 ## 4. 画面とデータの対応
@@ -113,7 +115,7 @@ bash scripts/qa/with_server.sh python3 scripts/qa/shots.py /tmp/shots
 
 ## 8. 未確定事項(引き継ぎメモ)
 
-- OGP画像を絶対URLにするため、Netlifyの環境変数 `VITE_SITE_URL`(例 `https://xxxx.netlify.app`)を設定してください(未設定だとLINEの画像が表示されないことがあります)。
+- OGP画像の絶対URLはGitHub Actionsのビルド時にGitHub Pagesの公開URLへ設定されます。
 - 「相手アタッカーへの注意点」はExcelに専用欄がなく、**失点傾向メモ**の内容として表示しています(カード下に注記あり)。専用欄が増えた場合は変換プログラムと `SchoolPage.jsx` を拡張してください。
 - 全校累計の傾向メモ(Excel `全校累計!B39` / `H39`)は現在空欄のため「未登録」と表示されます。
 - 自チームシートのExcelは60試合分の列までですが、JSON/Webアプリに試合数の上限はありません(Excel照合は60試合まで)。

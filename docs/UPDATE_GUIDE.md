@@ -14,7 +14,7 @@
    ```
 4. **結果を確認する**(下の表)
 5. **画面で確認**: `npm run dev` → ブラウザで3画面を確認。
-6. **公開**: `git add public/data && git commit -m "データ更新(◯/◯試合まで)" && git push` → Netlifyが自動公開。
+6. **公開**: `git add public/data && git commit -m "データ更新(◯/◯試合まで)" && git push` → `main` ブランチへのプッシュ後、GitHub ActionsがGitHub Pagesへ自動公開。
 
 ## 変換時に出るメッセージ
 | 表示 | 意味 | 対応 |
