@@ -1,0 +1,22 @@
+{
+  "name": "pta-volley-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "東陵中PTAバレー 分析ダッシュボード",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "data": "python scripts/excel_to_json/convert.py data-source/東陵中PTAバレー分析レポート2027.xlsx"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.15.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}

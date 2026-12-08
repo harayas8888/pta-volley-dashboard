@@ -1,0 +1,427 @@
+{
+  "teamName": "東陵中",
+  "record": {
+    "matches": 11,
+    "wins": 7,
+    "losses": 3,
+    "draws": 1,
+    "winRate": 0.6363636363636364,
+    "setsWon": 17,
+    "setsLost": 14,
+    "setRate": 0.5483870967741935,
+    "pointsFor": 405,
+    "pointsAgainst": 373,
+    "pointDiff": 32,
+    "myMistakes": 211,
+    "opponentMistakes": 204
+  },
+  "schoolRecords": [
+    {
+      "id": "有松中",
+      "name": "有松中",
+      "matches": 2,
+      "wins": 1,
+      "losses": 1,
+      "draws": 0,
+      "winRate": 0.5,
+      "setsWon": 2,
+      "setsLost": 4,
+      "setRate": 0.3333333333333333,
+      "pointsFor": 71,
+      "pointsAgainst": 82,
+      "pointDiff": -11,
+      "myMistakes": 40,
+      "opponentMistakes": 24
+    },
+    {
+      "id": "平子小",
+      "name": "平子小",
+      "matches": 1,
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "winRate": 1.0,
+      "setsWon": 2,
+      "setsLost": 1,
+      "setRate": 0.6666666666666666,
+      "pointsFor": 42,
+      "pointsAgainst": 36,
+      "pointDiff": 6,
+      "myMistakes": 17,
+      "opponentMistakes": 30
+    },
+    {
+      "id": "東丘小",
+      "name": "東丘小",
+      "matches": 1,
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "winRate": 1.0,
+      "setsWon": 2,
+      "setsLost": 1,
+      "setRate": 0.6666666666666666,
+      "pointsFor": 39,
+      "pointsAgainst": 33,
+      "pointDiff": 6,
+      "myMistakes": 14,
+      "opponentMistakes": 24
+    },
+    {
+      "id": "桃山小",
+      "name": "桃山小",
+      "matches": 1,
+      "wins": 0,
+      "losses": 1,
+      "draws": 0,
+      "winRate": 0.0,
+      "setsWon": 0,
+      "setsLost": 3,
+      "setRate": 0.0,
+      "pointsFor": 34,
+      "pointsAgainst": 45,
+      "pointDiff": -11,
+      "myMistakes": 25,
+      "opponentMistakes": 16
+    },
+    {
+      "id": "太子小",
+      "name": "太子小",
+      "matches": 1,
+      "wins": 0,
+      "losses": 1,
+      "draws": 0,
+      "winRate": 0.0,
+      "setsWon": 1,
+      "setsLost": 2,
+      "setRate": 0.3333333333333333,
+      "pointsFor": 41,
+      "pointsAgainst": 40,
+      "pointDiff": 1,
+      "myMistakes": 29,
+      "opponentMistakes": 16
+    },
+    {
+      "id": "有松小",
+      "name": "有松小",
+      "matches": 1,
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "winRate": 1.0,
+      "setsWon": 3,
+      "setsLost": 0,
+      "setRate": 1.0,
+      "pointsFor": 45,
+      "pointsAgainst": 22,
+      "pointDiff": 23,
+      "myMistakes": 10,
+      "opponentMistakes": 24
+    },
+    {
+      "id": "神の倉小",
+      "name": "神の倉小",
+      "matches": 1,
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "winRate": 1.0,
+      "setsWon": 2,
+      "setsLost": 1,
+      "setRate": 0.6666666666666666,
+      "pointsFor": 38,
+      "pointsAgainst": 35,
+      "pointDiff": 3,
+      "myMistakes": 23,
+      "opponentMistakes": 21
+    },
+    {
+      "id": "千鳥ヶ丘中",
+      "name": "千鳥ヶ丘中",
+      "matches": 1,
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "winRate": 1.0,
+      "setsWon": 2,
+      "setsLost": 1,
+      "setRate": 0.6666666666666666,
+      "pointsFor": 36,
+      "pointsAgainst": 31,
+      "pointDiff": 5,
+      "myMistakes": 22,
+      "opponentMistakes": 15
+    },
+    {
+      "id": "南陵小",
+      "name": "南陵小",
+      "matches": 1,
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "winRate": 1.0,
+      "setsWon": 2,
+      "setsLost": 0,
+      "setRate": 1.0,
+      "pointsFor": 30,
+      "pointsAgainst": 23,
+      "pointDiff": 7,
+      "myMistakes": 16,
+      "opponentMistakes": 20
+    },
+    {
+      "id": "神の倉中",
+      "name": "神の倉中",
+      "matches": 1,
+      "wins": 0,
+      "losses": 0,
+      "draws": 1,
+      "winRate": 0.0,
+      "setsWon": 1,
+      "setsLost": 1,
+      "setRate": 0.5,
+      "pointsFor": 29,
+      "pointsAgainst": 26,
+      "pointDiff": 3,
+      "myMistakes": 15,
+      "opponentMistakes": 14
+    }
+  ],
+  "scoreCourses": {
+    "total": 201,
+    "items": [
+      {
+        "id": "right_corner",
+        "name": "ライトコーナー",
+        "count": 9,
+        "ratio": 0.04477611940298507
+      },
+      {
+        "id": "back_back",
+        "name": "バックバック",
+        "count": 55,
+        "ratio": 0.2736318407960199
+      },
+      {
+        "id": "left_corner",
+        "name": "レフトコーナー",
+        "count": 8,
+        "ratio": 0.03980099502487562
+      },
+      {
+        "id": "right_over",
+        "name": "ライトアタッカー越え",
+        "count": 35,
+        "ratio": 0.17412935323383086
+      },
+      {
+        "id": "right_triangle",
+        "name": "ライト三角",
+        "count": 20,
+        "ratio": 0.09950248756218906
+      },
+      {
+        "id": "baksen_front",
+        "name": "バクセン前",
+        "count": 22,
+        "ratio": 0.10945273631840796
+      },
+      {
+        "id": "left_triangle",
+        "name": "レフト三角",
+        "count": 7,
+        "ratio": 0.03482587064676617
+      },
+      {
+        "id": "left_over",
+        "name": "レフトアタッカー越え",
+        "count": 23,
+        "ratio": 0.11442786069651742
+      },
+      {
+        "id": "right_front",
+        "name": "ライトアタッカー前",
+        "count": 12,
+        "ratio": 0.05970149253731343
+      },
+      {
+        "id": "left_front",
+        "name": "レフトアタッカー前",
+        "count": 7,
+        "ratio": 0.03482587064676617
+      },
+      {
+        "id": "setter_front",
+        "name": "セッター前",
+        "count": 3,
+        "ratio": 0.014925373134328358
+      }
+    ],
+    "rankedIds": [
+      "back_back",
+      "right_over",
+      "left_over",
+      "baksen_front",
+      "right_triangle",
+      "right_front",
+      "right_corner",
+      "left_corner",
+      "left_triangle",
+      "left_front",
+      "setter_front"
+    ],
+    "top3": [
+      "back_back",
+      "right_over",
+      "left_over"
+    ]
+  },
+  "lossCourses": {
+    "total": 162,
+    "items": [
+      {
+        "id": "right_corner",
+        "name": "ライトコーナー",
+        "count": 4,
+        "ratio": 0.024691358024691357
+      },
+      {
+        "id": "back_back",
+        "name": "バックバック",
+        "count": 46,
+        "ratio": 0.2839506172839506
+      },
+      {
+        "id": "left_corner",
+        "name": "レフトコーナー",
+        "count": 12,
+        "ratio": 0.07407407407407407
+      },
+      {
+        "id": "right_over",
+        "name": "ライトアタッカー越え",
+        "count": 16,
+        "ratio": 0.09876543209876543
+      },
+      {
+        "id": "right_triangle",
+        "name": "ライト三角",
+        "count": 8,
+        "ratio": 0.04938271604938271
+      },
+      {
+        "id": "baksen_front",
+        "name": "バクセン前",
+        "count": 10,
+        "ratio": 0.06172839506172839
+      },
+      {
+        "id": "left_triangle",
+        "name": "レフト三角",
+        "count": 8,
+        "ratio": 0.04938271604938271
+      },
+      {
+        "id": "left_over",
+        "name": "レフトアタッカー越え",
+        "count": 30,
+        "ratio": 0.18518518518518517
+      },
+      {
+        "id": "right_front",
+        "name": "ライトアタッカー前",
+        "count": 17,
+        "ratio": 0.10493827160493827
+      },
+      {
+        "id": "left_front",
+        "name": "レフトアタッカー前",
+        "count": 10,
+        "ratio": 0.06172839506172839
+      },
+      {
+        "id": "setter_front",
+        "name": "セッター前",
+        "count": 1,
+        "ratio": 0.006172839506172839
+      }
+    ],
+    "rankedIds": [
+      "back_back",
+      "left_over",
+      "right_front",
+      "right_over",
+      "left_corner",
+      "baksen_front",
+      "left_front",
+      "right_triangle",
+      "left_triangle",
+      "right_corner",
+      "setter_front"
+    ],
+    "top3": [
+      "back_back",
+      "left_over",
+      "right_front"
+    ]
+  },
+  "opponentMistakes": {
+    "total": 204,
+    "perMatchTotal": 18.545454545454547,
+    "items": [
+      {
+        "id": "dori",
+        "name": "ドリ",
+        "count": 33,
+        "ratio": 0.16176470588235295,
+        "perMatch": 3.0
+      },
+      {
+        "id": "uchikomi",
+        "name": "打ち込み",
+        "count": 27,
+        "ratio": 0.1323529411764706,
+        "perMatch": 2.4545454545454546
+      },
+      {
+        "id": "out",
+        "name": "アウト",
+        "count": 36,
+        "ratio": 0.17647058823529413,
+        "perMatch": 3.272727272727273
+      },
+      {
+        "id": "omiai",
+        "name": "お見合い",
+        "count": 3,
+        "ratio": 0.014705882352941176,
+        "perMatch": 0.2727272727272727
+      },
+      {
+        "id": "serve_miss",
+        "name": "サーブミス",
+        "count": 39,
+        "ratio": 0.19117647058823528,
+        "perMatch": 3.5454545454545454
+      },
+      {
+        "id": "receive_miss",
+        "name": "レシーブミス",
+        "count": 48,
+        "ratio": 0.23529411764705882,
+        "perMatch": 4.363636363636363
+      },
+      {
+        "id": "pass_miss",
+        "name": "パスミス",
+        "count": 18,
+        "ratio": 0.08823529411764706,
+        "perMatch": 1.6363636363636365
+      }
+    ]
+  },
+  "memos": {
+    "score": null,
+    "loss": null
+  }
+}

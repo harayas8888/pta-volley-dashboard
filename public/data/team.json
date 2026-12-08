@@ -1,0 +1,427 @@
+{
+  "matches": [
+    {
+      "id": "20261003_有松中",
+      "order": 1,
+      "date": "2026-10-03",
+      "school": "有松中",
+      "result": "win",
+      "scoreText": "①11-14 ②15-11 ③15-12",
+      "pointsFor": 41,
+      "pointsAgainst": 37,
+      "mistakes": {
+        "dori": 4,
+        "uchikomi": 3,
+        "out": 2,
+        "omiai": 0,
+        "serve_miss": 5,
+        "receive_miss": 3,
+        "pass_miss": 2
+      },
+      "mistakeTotal": 19,
+      "opponentMistakes": {
+        "dori": 3,
+        "uchikomi": 2,
+        "out": 3,
+        "omiai": 0,
+        "serve_miss": 1,
+        "receive_miss": 3,
+        "pass_miss": 0
+      },
+      "opponentMistakeTotal": 12
+    },
+    {
+      "id": "20261010_平子小",
+      "order": 2,
+      "date": "2026-10-10",
+      "school": "平子小",
+      "result": "win",
+      "scoreText": "①12-15 ②15-10 ③15-11",
+      "pointsFor": 42,
+      "pointsAgainst": 36,
+      "mistakes": {
+        "dori": 2,
+        "uchikomi": 6,
+        "out": 2,
+        "omiai": 0,
+        "serve_miss": 4,
+        "receive_miss": 2,
+        "pass_miss": 1
+      },
+      "mistakeTotal": 17,
+      "opponentMistakes": {
+        "dori": 3,
+        "uchikomi": 7,
+        "out": 2,
+        "omiai": 0,
+        "serve_miss": 13,
+        "receive_miss": 4,
+        "pass_miss": 1
+      },
+      "opponentMistakeTotal": 30
+    },
+    {
+      "id": "20261017_東丘小",
+      "order": 3,
+      "date": "2026-10-17",
+      "school": "東丘小",
+      "result": "win",
+      "scoreText": "①9-15 ②15-8 ③15-10",
+      "pointsFor": 39,
+      "pointsAgainst": 33,
+      "mistakes": {
+        "dori": 1,
+        "uchikomi": 1,
+        "out": 7,
+        "omiai": 0,
+        "serve_miss": 3,
+        "receive_miss": 2,
+        "pass_miss": 0
+      },
+      "mistakeTotal": 14,
+      "opponentMistakes": {
+        "dori": 4,
+        "uchikomi": 3,
+        "out": 5,
+        "omiai": 2,
+        "serve_miss": 2,
+        "receive_miss": 6,
+        "pass_miss": 2
+      },
+      "opponentMistakeTotal": 24
+    },
+    {
+      "id": "20261024_桃山小",
+      "order": 4,
+      "date": "2026-10-24",
+      "school": "桃山小",
+      "result": "loss",
+      "scoreText": "①8-15 ②12-15 ③14-15",
+      "pointsFor": 34,
+      "pointsAgainst": 45,
+      "mistakes": {
+        "dori": 5,
+        "uchikomi": 7,
+        "out": 4,
+        "omiai": 2,
+        "serve_miss": 0,
+        "receive_miss": 2,
+        "pass_miss": 5
+      },
+      "mistakeTotal": 25,
+      "opponentMistakes": {
+        "dori": 4,
+        "uchikomi": 1,
+        "out": 3,
+        "omiai": 0,
+        "serve_miss": 5,
+        "receive_miss": 3,
+        "pass_miss": 0
+      },
+      "opponentMistakeTotal": 16
+    },
+    {
+      "id": "20261107_太子小",
+      "order": 5,
+      "date": "2026-11-07",
+      "school": "太子小",
+      "result": "loss",
+      "scoreText": "①14-15 ②12-15 ③15-10",
+      "pointsFor": 41,
+      "pointsAgainst": 40,
+      "mistakes": {
+        "dori": 10,
+        "uchikomi": 2,
+        "out": 3,
+        "omiai": 3,
+        "serve_miss": 6,
+        "receive_miss": 2,
+        "pass_miss": 3
+      },
+      "mistakeTotal": 29,
+      "opponentMistakes": {
+        "dori": 3,
+        "uchikomi": 3,
+        "out": 0,
+        "omiai": 0,
+        "serve_miss": 3,
+        "receive_miss": 5,
+        "pass_miss": 2
+      },
+      "opponentMistakeTotal": 16
+    },
+    {
+      "id": "20261114_有松小",
+      "order": 6,
+      "date": "2026-11-14",
+      "school": "有松小",
+      "result": "win",
+      "scoreText": "①15-7 ②15-8 ③15-7",
+      "pointsFor": 45,
+      "pointsAgainst": 22,
+      "mistakes": {
+        "dori": 0,
+        "uchikomi": 0,
+        "out": 0,
+        "omiai": 0,
+        "serve_miss": 2,
+        "receive_miss": 5,
+        "pass_miss": 3
+      },
+      "mistakeTotal": 10,
+      "opponentMistakes": {
+        "dori": 1,
+        "uchikomi": 2,
+        "out": 5,
+        "omiai": 0,
+        "serve_miss": 2,
+        "receive_miss": 10,
+        "pass_miss": 4
+      },
+      "opponentMistakeTotal": 24
+    },
+    {
+      "id": "20261120_有松中",
+      "order": 7,
+      "date": "2026-11-20",
+      "school": "有松中",
+      "result": "loss",
+      "scoreText": "①11-15 ②7-15 ③12-15",
+      "pointsFor": 30,
+      "pointsAgainst": 45,
+      "mistakes": {
+        "dori": 1,
+        "uchikomi": 6,
+        "out": 2,
+        "omiai": 1,
+        "serve_miss": 4,
+        "receive_miss": 4,
+        "pass_miss": 3
+      },
+      "mistakeTotal": 21,
+      "opponentMistakes": {
+        "dori": 2,
+        "uchikomi": 1,
+        "out": 2,
+        "omiai": 1,
+        "serve_miss": 2,
+        "receive_miss": 4,
+        "pass_miss": 0
+      },
+      "opponentMistakeTotal": 12
+    },
+    {
+      "id": "20261121_神の倉小",
+      "order": 8,
+      "date": "2026-11-21",
+      "school": "神の倉小",
+      "result": "win",
+      "scoreText": "①15-13 ②15-7 ③8-15",
+      "pointsFor": 38,
+      "pointsAgainst": 35,
+      "mistakes": {
+        "dori": 5,
+        "uchikomi": 5,
+        "out": 0,
+        "omiai": 0,
+        "serve_miss": 6,
+        "receive_miss": 6,
+        "pass_miss": 1
+      },
+      "mistakeTotal": 23,
+      "opponentMistakes": {
+        "dori": 5,
+        "uchikomi": 5,
+        "out": 1,
+        "omiai": 0,
+        "serve_miss": 3,
+        "receive_miss": 5,
+        "pass_miss": 2
+      },
+      "opponentMistakeTotal": 21
+    },
+    {
+      "id": "20261128_千鳥ヶ丘中",
+      "order": 9,
+      "date": "2026-11-28",
+      "school": "千鳥ヶ丘中",
+      "result": "win",
+      "scoreText": "①15-9 ②6-15 ③15-7",
+      "pointsFor": 36,
+      "pointsAgainst": 31,
+      "mistakes": {
+        "dori": 5,
+        "uchikomi": 0,
+        "out": 2,
+        "omiai": 1,
+        "serve_miss": 6,
+        "receive_miss": 6,
+        "pass_miss": 2
+      },
+      "mistakeTotal": 22,
+      "opponentMistakes": {
+        "dori": 1,
+        "uchikomi": 0,
+        "out": 4,
+        "omiai": 0,
+        "serve_miss": 4,
+        "receive_miss": 1,
+        "pass_miss": 5
+      },
+      "opponentMistakeTotal": 15
+    },
+    {
+      "id": "20261204_南陵小",
+      "order": 10,
+      "date": "2026-12-04",
+      "school": "南陵小",
+      "result": "win",
+      "scoreText": "①15-13 ②15-10",
+      "pointsFor": 30,
+      "pointsAgainst": 23,
+      "mistakes": {
+        "dori": 4,
+        "uchikomi": 5,
+        "out": 1,
+        "omiai": 0,
+        "serve_miss": 2,
+        "receive_miss": 2,
+        "pass_miss": 2
+      },
+      "mistakeTotal": 16,
+      "opponentMistakes": {
+        "dori": 2,
+        "uchikomi": 2,
+        "out": 8,
+        "omiai": 0,
+        "serve_miss": 2,
+        "receive_miss": 4,
+        "pass_miss": 2
+      },
+      "opponentMistakeTotal": 20
+    },
+    {
+      "id": "20261205_神の倉中",
+      "order": 11,
+      "date": "2026-12-05",
+      "school": "神の倉中",
+      "result": "draw",
+      "scoreText": "①14-15 ③15-11",
+      "pointsFor": 29,
+      "pointsAgainst": 26,
+      "mistakes": {
+        "dori": 2,
+        "uchikomi": 2,
+        "out": 0,
+        "omiai": 0,
+        "serve_miss": 3,
+        "receive_miss": 4,
+        "pass_miss": 4
+      },
+      "mistakeTotal": 15,
+      "opponentMistakes": {
+        "dori": 5,
+        "uchikomi": 1,
+        "out": 3,
+        "omiai": 0,
+        "serve_miss": 2,
+        "receive_miss": 3,
+        "pass_miss": 0
+      },
+      "opponentMistakeTotal": 14
+    }
+  ],
+  "mistakes": [
+    {
+      "id": "dori",
+      "name": "ドリ",
+      "total": 39,
+      "perMatch": 3.5454545454545454,
+      "recent3Avg": 3.6666666666666665,
+      "diffFromPrev": -2,
+      "rank": 2,
+      "ratio": 0.1848341232227488
+    },
+    {
+      "id": "uchikomi",
+      "name": "打ち込み",
+      "total": 37,
+      "perMatch": 3.3636363636363638,
+      "recent3Avg": 2.3333333333333335,
+      "diffFromPrev": -3,
+      "rank": 4,
+      "ratio": 0.17535545023696683
+    },
+    {
+      "id": "out",
+      "name": "アウト",
+      "total": 23,
+      "perMatch": 2.090909090909091,
+      "recent3Avg": 1.0,
+      "diffFromPrev": -1,
+      "rank": 6,
+      "ratio": 0.10900473933649289
+    },
+    {
+      "id": "omiai",
+      "name": "お見合い",
+      "total": 7,
+      "perMatch": 0.6363636363636364,
+      "recent3Avg": 0.3333333333333333,
+      "diffFromPrev": 0,
+      "rank": 7,
+      "ratio": 0.03317535545023697
+    },
+    {
+      "id": "serve_miss",
+      "name": "サーブミス",
+      "total": 41,
+      "perMatch": 3.727272727272727,
+      "recent3Avg": 3.6666666666666665,
+      "diffFromPrev": 1,
+      "rank": 1,
+      "ratio": 0.1943127962085308
+    },
+    {
+      "id": "receive_miss",
+      "name": "レシーブミス",
+      "total": 38,
+      "perMatch": 3.4545454545454546,
+      "recent3Avg": 4.0,
+      "diffFromPrev": 2,
+      "rank": 3,
+      "ratio": 0.18009478672985782
+    },
+    {
+      "id": "pass_miss",
+      "name": "パスミス",
+      "total": 26,
+      "perMatch": 2.3636363636363638,
+      "recent3Avg": 2.6666666666666665,
+      "diffFromPrev": 2,
+      "rank": 5,
+      "ratio": 0.12322274881516587
+    }
+  ],
+  "rankedIds": [
+    "serve_miss",
+    "dori",
+    "receive_miss",
+    "uchikomi",
+    "pass_miss",
+    "out",
+    "omiai"
+  ],
+  "recentMatchIds": [
+    "20261128_千鳥ヶ丘中",
+    "20261204_南陵小",
+    "20261205_神の倉中"
+  ],
+  "totals": {
+    "mistakes": 211,
+    "mistakesPerMatch": 19.181818181818183,
+    "pointsFor": 405,
+    "pointsAgainst": 373
+  },
+  "opponentMistakeTotal": 204
+}

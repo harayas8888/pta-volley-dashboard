@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+# 元のExcelにはラリー単位の生データ・個人名が含まれるためGitHubに上げない
+data-source/*.xlsx
+*.xlsx
+scripts/excel_to_json/out/
+__pycache__

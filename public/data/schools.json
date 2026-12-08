@@ -1,0 +1,2526 @@
+{
+  "schools": [
+    {
+      "id": "有松中",
+      "name": "有松中",
+      "order": 1,
+      "record": {
+        "matches": 2,
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "winRate": 0.5,
+        "setsWon": 2,
+        "setsLost": 4,
+        "setRate": 0.3333333333333333,
+        "pointsFor": 71,
+        "pointsAgainst": 82,
+        "pointDiff": -11,
+        "myMistakes": 40,
+        "opponentMistakes": 24
+      },
+      "scoreCourses": {
+        "total": 47,
+        "items": [
+          {
+            "id": "right_corner",
+            "name": "ライトコーナー",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "back_back",
+            "name": "バックバック",
+            "count": 17,
+            "ratio": 0.3617021276595745
+          },
+          {
+            "id": "left_corner",
+            "name": "レフトコーナー",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "right_over",
+            "name": "ライトアタッカー越え",
+            "count": 7,
+            "ratio": 0.14893617021276595
+          },
+          {
+            "id": "right_triangle",
+            "name": "ライト三角",
+            "count": 7,
+            "ratio": 0.14893617021276595
+          },
+          {
+            "id": "baksen_front",
+            "name": "バクセン前",
+            "count": 4,
+            "ratio": 0.0851063829787234
+          },
+          {
+            "id": "left_triangle",
+            "name": "レフト三角",
+            "count": 2,
+            "ratio": 0.0425531914893617
+          },
+          {
+            "id": "left_over",
+            "name": "レフトアタッカー越え",
+            "count": 4,
+            "ratio": 0.0851063829787234
+          },
+          {
+            "id": "right_front",
+            "name": "ライトアタッカー前",
+            "count": 5,
+            "ratio": 0.10638297872340426
+          },
+          {
+            "id": "left_front",
+            "name": "レフトアタッカー前",
+            "count": 1,
+            "ratio": 0.02127659574468085
+          },
+          {
+            "id": "setter_front",
+            "name": "セッター前",
+            "count": 0,
+            "ratio": 0.0
+          }
+        ],
+        "rankedIds": [
+          "back_back",
+          "right_over",
+          "right_triangle",
+          "right_front",
+          "baksen_front",
+          "left_over",
+          "left_triangle",
+          "left_front"
+        ],
+        "top3": [
+          "back_back",
+          "right_over",
+          "right_triangle"
+        ]
+      },
+      "lossCourses": {
+        "total": 42,
+        "items": [
+          {
+            "id": "right_corner",
+            "name": "ライトコーナー",
+            "count": 1,
+            "ratio": 0.023809523809523808
+          },
+          {
+            "id": "back_back",
+            "name": "バックバック",
+            "count": 16,
+            "ratio": 0.38095238095238093
+          },
+          {
+            "id": "left_corner",
+            "name": "レフトコーナー",
+            "count": 1,
+            "ratio": 0.023809523809523808
+          },
+          {
+            "id": "right_over",
+            "name": "ライトアタッカー越え",
+            "count": 4,
+            "ratio": 0.09523809523809523
+          },
+          {
+            "id": "right_triangle",
+            "name": "ライト三角",
+            "count": 2,
+            "ratio": 0.047619047619047616
+          },
+          {
+            "id": "baksen_front",
+            "name": "バクセン前",
+            "count": 6,
+            "ratio": 0.14285714285714285
+          },
+          {
+            "id": "left_triangle",
+            "name": "レフト三角",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_over",
+            "name": "レフトアタッカー越え",
+            "count": 7,
+            "ratio": 0.16666666666666666
+          },
+          {
+            "id": "right_front",
+            "name": "ライトアタッカー前",
+            "count": 3,
+            "ratio": 0.07142857142857142
+          },
+          {
+            "id": "left_front",
+            "name": "レフトアタッカー前",
+            "count": 2,
+            "ratio": 0.047619047619047616
+          },
+          {
+            "id": "setter_front",
+            "name": "セッター前",
+            "count": 0,
+            "ratio": 0.0
+          }
+        ],
+        "rankedIds": [
+          "back_back",
+          "left_over",
+          "baksen_front",
+          "right_over",
+          "right_front",
+          "right_triangle",
+          "left_front",
+          "right_corner",
+          "left_corner"
+        ],
+        "top3": [
+          "back_back",
+          "left_over",
+          "baksen_front"
+        ]
+      },
+      "opponentMistakes": {
+        "total": 24,
+        "perMatchTotal": 12.0,
+        "items": [
+          {
+            "id": "dori",
+            "name": "ドリ",
+            "count": 5,
+            "ratio": 0.20833333333333334,
+            "perMatch": 2.5
+          },
+          {
+            "id": "uchikomi",
+            "name": "打ち込み",
+            "count": 3,
+            "ratio": 0.125,
+            "perMatch": 1.5
+          },
+          {
+            "id": "out",
+            "name": "アウト",
+            "count": 5,
+            "ratio": 0.20833333333333334,
+            "perMatch": 2.5
+          },
+          {
+            "id": "omiai",
+            "name": "お見合い",
+            "count": 1,
+            "ratio": 0.041666666666666664,
+            "perMatch": 0.5
+          },
+          {
+            "id": "serve_miss",
+            "name": "サーブミス",
+            "count": 3,
+            "ratio": 0.125,
+            "perMatch": 1.5
+          },
+          {
+            "id": "receive_miss",
+            "name": "レシーブミス",
+            "count": 7,
+            "ratio": 0.2916666666666667,
+            "perMatch": 3.5
+          },
+          {
+            "id": "pass_miss",
+            "name": "パスミス",
+            "count": 0,
+            "ratio": 0.0,
+            "perMatch": 0.0
+          }
+        ]
+      },
+      "matchIds": [
+        "20261003_有松中",
+        "20261120_有松中"
+      ],
+      "memos": {
+        "score": "・高身長２人のアタッカー周りを狙う\n・バックは１名、弱めの人がいる",
+        "loss": "・高身長２人のアタックは脅威なし\n・他のアタッカーはワイパーだったり、アタック寸前に方向転換してくるため、早く動き始めないこと"
+      }
+    },
+    {
+      "id": "平子小",
+      "name": "平子小",
+      "order": 2,
+      "record": {
+        "matches": 1,
+        "wins": 1,
+        "losses": 0,
+        "draws": 0,
+        "winRate": 1.0,
+        "setsWon": 2,
+        "setsLost": 1,
+        "setRate": 0.6666666666666666,
+        "pointsFor": 42,
+        "pointsAgainst": 36,
+        "pointDiff": 6,
+        "myMistakes": 17,
+        "opponentMistakes": 30
+      },
+      "scoreCourses": {
+        "total": 12,
+        "items": [
+          {
+            "id": "right_corner",
+            "name": "ライトコーナー",
+            "count": 1,
+            "ratio": 0.08333333333333333
+          },
+          {
+            "id": "back_back",
+            "name": "バックバック",
+            "count": 4,
+            "ratio": 0.3333333333333333
+          },
+          {
+            "id": "left_corner",
+            "name": "レフトコーナー",
+            "count": 1,
+            "ratio": 0.08333333333333333
+          },
+          {
+            "id": "right_over",
+            "name": "ライトアタッカー越え",
+            "count": 2,
+            "ratio": 0.16666666666666666
+          },
+          {
+            "id": "right_triangle",
+            "name": "ライト三角",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "baksen_front",
+            "name": "バクセン前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_triangle",
+            "name": "レフト三角",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_over",
+            "name": "レフトアタッカー越え",
+            "count": 3,
+            "ratio": 0.25
+          },
+          {
+            "id": "right_front",
+            "name": "ライトアタッカー前",
+            "count": 1,
+            "ratio": 0.08333333333333333
+          },
+          {
+            "id": "left_front",
+            "name": "レフトアタッカー前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "setter_front",
+            "name": "セッター前",
+            "count": 0,
+            "ratio": 0.0
+          }
+        ],
+        "rankedIds": [
+          "back_back",
+          "left_over",
+          "right_over",
+          "right_corner",
+          "left_corner",
+          "right_front"
+        ],
+        "top3": [
+          "back_back",
+          "left_over",
+          "right_over"
+        ]
+      },
+      "lossCourses": {
+        "total": 19,
+        "items": [
+          {
+            "id": "right_corner",
+            "name": "ライトコーナー",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "back_back",
+            "name": "バックバック",
+            "count": 3,
+            "ratio": 0.15789473684210525
+          },
+          {
+            "id": "left_corner",
+            "name": "レフトコーナー",
+            "count": 3,
+            "ratio": 0.15789473684210525
+          },
+          {
+            "id": "right_over",
+            "name": "ライトアタッカー越え",
+            "count": 2,
+            "ratio": 0.10526315789473684
+          },
+          {
+            "id": "right_triangle",
+            "name": "ライト三角",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "baksen_front",
+            "name": "バクセン前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_triangle",
+            "name": "レフト三角",
+            "count": 1,
+            "ratio": 0.05263157894736842
+          },
+          {
+            "id": "left_over",
+            "name": "レフトアタッカー越え",
+            "count": 4,
+            "ratio": 0.21052631578947367
+          },
+          {
+            "id": "right_front",
+            "name": "ライトアタッカー前",
+            "count": 4,
+            "ratio": 0.21052631578947367
+          },
+          {
+            "id": "left_front",
+            "name": "レフトアタッカー前",
+            "count": 2,
+            "ratio": 0.10526315789473684
+          },
+          {
+            "id": "setter_front",
+            "name": "セッター前",
+            "count": 0,
+            "ratio": 0.0
+          }
+        ],
+        "rankedIds": [
+          "left_over",
+          "right_front",
+          "back_back",
+          "left_corner",
+          "right_over",
+          "left_front",
+          "left_triangle"
+        ],
+        "top3": [
+          "left_over",
+          "right_front",
+          "back_back"
+        ]
+      },
+      "opponentMistakes": {
+        "total": 30,
+        "perMatchTotal": 30.0,
+        "items": [
+          {
+            "id": "dori",
+            "name": "ドリ",
+            "count": 3,
+            "ratio": 0.1,
+            "perMatch": 3.0
+          },
+          {
+            "id": "uchikomi",
+            "name": "打ち込み",
+            "count": 7,
+            "ratio": 0.23333333333333334,
+            "perMatch": 7.0
+          },
+          {
+            "id": "out",
+            "name": "アウト",
+            "count": 2,
+            "ratio": 0.06666666666666667,
+            "perMatch": 2.0
+          },
+          {
+            "id": "omiai",
+            "name": "お見合い",
+            "count": 0,
+            "ratio": 0.0,
+            "perMatch": 0.0
+          },
+          {
+            "id": "serve_miss",
+            "name": "サーブミス",
+            "count": 13,
+            "ratio": 0.43333333333333335,
+            "perMatch": 13.0
+          },
+          {
+            "id": "receive_miss",
+            "name": "レシーブミス",
+            "count": 4,
+            "ratio": 0.13333333333333333,
+            "perMatch": 4.0
+          },
+          {
+            "id": "pass_miss",
+            "name": "パスミス",
+            "count": 1,
+            "ratio": 0.03333333333333333,
+            "perMatch": 1.0
+          }
+        ]
+      },
+      "matchIds": [
+        "20261010_平子小"
+      ],
+      "memos": {
+        "score": "・上手いのはライトアタッカーとバクセンのみ。そこ以外を狙う",
+        "loss": "・前チョンが多いため要注意"
+      }
+    },
+    {
+      "id": "東丘小",
+      "name": "東丘小",
+      "order": 3,
+      "record": {
+        "matches": 1,
+        "wins": 1,
+        "losses": 0,
+        "draws": 0,
+        "winRate": 1.0,
+        "setsWon": 2,
+        "setsLost": 1,
+        "setRate": 0.6666666666666666,
+        "pointsFor": 39,
+        "pointsAgainst": 33,
+        "pointDiff": 6,
+        "myMistakes": 14,
+        "opponentMistakes": 24
+      },
+      "scoreCourses": {
+        "total": 15,
+        "items": [
+          {
+            "id": "right_corner",
+            "name": "ライトコーナー",
+            "count": 1,
+            "ratio": 0.06666666666666667
+          },
+          {
+            "id": "back_back",
+            "name": "バックバック",
+            "count": 7,
+            "ratio": 0.4666666666666667
+          },
+          {
+            "id": "left_corner",
+            "name": "レフトコーナー",
+            "count": 1,
+            "ratio": 0.06666666666666667
+          },
+          {
+            "id": "right_over",
+            "name": "ライトアタッカー越え",
+            "count": 1,
+            "ratio": 0.06666666666666667
+          },
+          {
+            "id": "right_triangle",
+            "name": "ライト三角",
+            "count": 2,
+            "ratio": 0.13333333333333333
+          },
+          {
+            "id": "baksen_front",
+            "name": "バクセン前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_triangle",
+            "name": "レフト三角",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_over",
+            "name": "レフトアタッカー越え",
+            "count": 1,
+            "ratio": 0.06666666666666667
+          },
+          {
+            "id": "right_front",
+            "name": "ライトアタッカー前",
+            "count": 1,
+            "ratio": 0.06666666666666667
+          },
+          {
+            "id": "left_front",
+            "name": "レフトアタッカー前",
+            "count": 1,
+            "ratio": 0.06666666666666667
+          },
+          {
+            "id": "setter_front",
+            "name": "セッター前",
+            "count": 0,
+            "ratio": 0.0
+          }
+        ],
+        "rankedIds": [
+          "back_back",
+          "right_triangle",
+          "right_corner",
+          "left_corner",
+          "right_over",
+          "left_over",
+          "right_front",
+          "left_front"
+        ],
+        "top3": [
+          "back_back",
+          "right_triangle",
+          "right_corner"
+        ]
+      },
+      "lossCourses": {
+        "total": 19,
+        "items": [
+          {
+            "id": "right_corner",
+            "name": "ライトコーナー",
+            "count": 2,
+            "ratio": 0.10526315789473684
+          },
+          {
+            "id": "back_back",
+            "name": "バックバック",
+            "count": 6,
+            "ratio": 0.3157894736842105
+          },
+          {
+            "id": "left_corner",
+            "name": "レフトコーナー",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "right_over",
+            "name": "ライトアタッカー越え",
+            "count": 3,
+            "ratio": 0.15789473684210525
+          },
+          {
+            "id": "right_triangle",
+            "name": "ライト三角",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "baksen_front",
+            "name": "バクセン前",
+            "count": 1,
+            "ratio": 0.05263157894736842
+          },
+          {
+            "id": "left_triangle",
+            "name": "レフト三角",
+            "count": 1,
+            "ratio": 0.05263157894736842
+          },
+          {
+            "id": "left_over",
+            "name": "レフトアタッカー越え",
+            "count": 4,
+            "ratio": 0.21052631578947367
+          },
+          {
+            "id": "right_front",
+            "name": "ライトアタッカー前",
+            "count": 2,
+            "ratio": 0.10526315789473684
+          },
+          {
+            "id": "left_front",
+            "name": "レフトアタッカー前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "setter_front",
+            "name": "セッター前",
+            "count": 0,
+            "ratio": 0.0
+          }
+        ],
+        "rankedIds": [
+          "back_back",
+          "left_over",
+          "right_over",
+          "right_corner",
+          "right_front",
+          "baksen_front",
+          "left_triangle"
+        ],
+        "top3": [
+          "back_back",
+          "left_over",
+          "right_over"
+        ]
+      },
+      "opponentMistakes": {
+        "total": 24,
+        "perMatchTotal": 24.0,
+        "items": [
+          {
+            "id": "dori",
+            "name": "ドリ",
+            "count": 4,
+            "ratio": 0.16666666666666666,
+            "perMatch": 4.0
+          },
+          {
+            "id": "uchikomi",
+            "name": "打ち込み",
+            "count": 3,
+            "ratio": 0.125,
+            "perMatch": 3.0
+          },
+          {
+            "id": "out",
+            "name": "アウト",
+            "count": 5,
+            "ratio": 0.20833333333333334,
+            "perMatch": 5.0
+          },
+          {
+            "id": "omiai",
+            "name": "お見合い",
+            "count": 2,
+            "ratio": 0.08333333333333333,
+            "perMatch": 2.0
+          },
+          {
+            "id": "serve_miss",
+            "name": "サーブミス",
+            "count": 2,
+            "ratio": 0.08333333333333333,
+            "perMatch": 2.0
+          },
+          {
+            "id": "receive_miss",
+            "name": "レシーブミス",
+            "count": 6,
+            "ratio": 0.25,
+            "perMatch": 6.0
+          },
+          {
+            "id": "pass_miss",
+            "name": "パスミス",
+            "count": 2,
+            "ratio": 0.08333333333333333,
+            "perMatch": 2.0
+          }
+        ]
+      },
+      "matchIds": [
+        "20261017_東丘小"
+      ],
+      "memos": {
+        "score": "・お見合いが多いため三角が狙い目\n・ライトバックおよびバックバックも狙い目",
+        "loss": "・あかさんは、ライトよりからのアタックは逆サイドへワイパー気味にうつため、ライトバックは要注意\n・あかさんのレフトよりのアタックはレフト三角やバクセン前が多い\n・英ちゃんはコーナーの速いアタックや打ち上げ気味のアタックに要注意"
+      }
+    },
+    {
+      "id": "桃山小",
+      "name": "桃山小",
+      "order": 4,
+      "record": {
+        "matches": 1,
+        "wins": 0,
+        "losses": 1,
+        "draws": 0,
+        "winRate": 0.0,
+        "setsWon": 0,
+        "setsLost": 3,
+        "setRate": 0.0,
+        "pointsFor": 34,
+        "pointsAgainst": 45,
+        "pointDiff": -11,
+        "myMistakes": 25,
+        "opponentMistakes": 16
+      },
+      "scoreCourses": {
+        "total": 18,
+        "items": [
+          {
+            "id": "right_corner",
+            "name": "ライトコーナー",
+            "count": 2,
+            "ratio": 0.1111111111111111
+          },
+          {
+            "id": "back_back",
+            "name": "バックバック",
+            "count": 4,
+            "ratio": 0.2222222222222222
+          },
+          {
+            "id": "left_corner",
+            "name": "レフトコーナー",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "right_over",
+            "name": "ライトアタッカー越え",
+            "count": 3,
+            "ratio": 0.16666666666666666
+          },
+          {
+            "id": "right_triangle",
+            "name": "ライト三角",
+            "count": 2,
+            "ratio": 0.1111111111111111
+          },
+          {
+            "id": "baksen_front",
+            "name": "バクセン前",
+            "count": 2,
+            "ratio": 0.1111111111111111
+          },
+          {
+            "id": "left_triangle",
+            "name": "レフト三角",
+            "count": 3,
+            "ratio": 0.16666666666666666
+          },
+          {
+            "id": "left_over",
+            "name": "レフトアタッカー越え",
+            "count": 1,
+            "ratio": 0.05555555555555555
+          },
+          {
+            "id": "right_front",
+            "name": "ライトアタッカー前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_front",
+            "name": "レフトアタッカー前",
+            "count": 1,
+            "ratio": 0.05555555555555555
+          },
+          {
+            "id": "setter_front",
+            "name": "セッター前",
+            "count": 0,
+            "ratio": 0.0
+          }
+        ],
+        "rankedIds": [
+          "back_back",
+          "right_over",
+          "left_triangle",
+          "right_corner",
+          "right_triangle",
+          "baksen_front",
+          "left_over",
+          "left_front"
+        ],
+        "top3": [
+          "back_back",
+          "right_over",
+          "left_triangle"
+        ]
+      },
+      "lossCourses": {
+        "total": 20,
+        "items": [
+          {
+            "id": "right_corner",
+            "name": "ライトコーナー",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "back_back",
+            "name": "バックバック",
+            "count": 12,
+            "ratio": 0.6
+          },
+          {
+            "id": "left_corner",
+            "name": "レフトコーナー",
+            "count": 4,
+            "ratio": 0.2
+          },
+          {
+            "id": "right_over",
+            "name": "ライトアタッカー越え",
+            "count": 1,
+            "ratio": 0.05
+          },
+          {
+            "id": "right_triangle",
+            "name": "ライト三角",
+            "count": 1,
+            "ratio": 0.05
+          },
+          {
+            "id": "baksen_front",
+            "name": "バクセン前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_triangle",
+            "name": "レフト三角",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_over",
+            "name": "レフトアタッカー越え",
+            "count": 1,
+            "ratio": 0.05
+          },
+          {
+            "id": "right_front",
+            "name": "ライトアタッカー前",
+            "count": 1,
+            "ratio": 0.05
+          },
+          {
+            "id": "left_front",
+            "name": "レフトアタッカー前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "setter_front",
+            "name": "セッター前",
+            "count": 0,
+            "ratio": 0.0
+          }
+        ],
+        "rankedIds": [
+          "back_back",
+          "left_corner",
+          "right_over",
+          "right_triangle",
+          "left_over",
+          "right_front"
+        ],
+        "top3": [
+          "back_back",
+          "left_corner",
+          "right_over"
+        ]
+      },
+      "opponentMistakes": {
+        "total": 16,
+        "perMatchTotal": 16.0,
+        "items": [
+          {
+            "id": "dori",
+            "name": "ドリ",
+            "count": 4,
+            "ratio": 0.25,
+            "perMatch": 4.0
+          },
+          {
+            "id": "uchikomi",
+            "name": "打ち込み",
+            "count": 1,
+            "ratio": 0.0625,
+            "perMatch": 1.0
+          },
+          {
+            "id": "out",
+            "name": "アウト",
+            "count": 3,
+            "ratio": 0.1875,
+            "perMatch": 3.0
+          },
+          {
+            "id": "omiai",
+            "name": "お見合い",
+            "count": 0,
+            "ratio": 0.0,
+            "perMatch": 0.0
+          },
+          {
+            "id": "serve_miss",
+            "name": "サーブミス",
+            "count": 5,
+            "ratio": 0.3125,
+            "perMatch": 5.0
+          },
+          {
+            "id": "receive_miss",
+            "name": "レシーブミス",
+            "count": 3,
+            "ratio": 0.1875,
+            "perMatch": 3.0
+          },
+          {
+            "id": "pass_miss",
+            "name": "パスミス",
+            "count": 0,
+            "ratio": 0.0,
+            "perMatch": 0.0
+          }
+        ]
+      },
+      "matchIds": [
+        "20261024_桃山小"
+      ],
+      "memos": {
+        "score": "・あまり穴がないが、バックバックが効果的",
+        "loss": "・ひろくんのアタックが速いため要注意"
+      }
+    },
+    {
+      "id": "太子小",
+      "name": "太子小",
+      "order": 5,
+      "record": {
+        "matches": 1,
+        "wins": 0,
+        "losses": 1,
+        "draws": 0,
+        "winRate": 0.0,
+        "setsWon": 1,
+        "setsLost": 2,
+        "setRate": 0.3333333333333333,
+        "pointsFor": 41,
+        "pointsAgainst": 40,
+        "pointDiff": 1,
+        "myMistakes": 29,
+        "opponentMistakes": 16
+      },
+      "scoreCourses": {
+        "total": 25,
+        "items": [
+          {
+            "id": "right_corner",
+            "name": "ライトコーナー",
+            "count": 1,
+            "ratio": 0.04
+          },
+          {
+            "id": "back_back",
+            "name": "バックバック",
+            "count": 4,
+            "ratio": 0.16
+          },
+          {
+            "id": "left_corner",
+            "name": "レフトコーナー",
+            "count": 1,
+            "ratio": 0.04
+          },
+          {
+            "id": "right_over",
+            "name": "ライトアタッカー越え",
+            "count": 6,
+            "ratio": 0.24
+          },
+          {
+            "id": "right_triangle",
+            "name": "ライト三角",
+            "count": 1,
+            "ratio": 0.04
+          },
+          {
+            "id": "baksen_front",
+            "name": "バクセン前",
+            "count": 6,
+            "ratio": 0.24
+          },
+          {
+            "id": "left_triangle",
+            "name": "レフト三角",
+            "count": 1,
+            "ratio": 0.04
+          },
+          {
+            "id": "left_over",
+            "name": "レフトアタッカー越え",
+            "count": 2,
+            "ratio": 0.08
+          },
+          {
+            "id": "right_front",
+            "name": "ライトアタッカー前",
+            "count": 2,
+            "ratio": 0.08
+          },
+          {
+            "id": "left_front",
+            "name": "レフトアタッカー前",
+            "count": 1,
+            "ratio": 0.04
+          },
+          {
+            "id": "setter_front",
+            "name": "セッター前",
+            "count": 0,
+            "ratio": 0.0
+          }
+        ],
+        "rankedIds": [
+          "right_over",
+          "baksen_front",
+          "back_back",
+          "left_over",
+          "right_front",
+          "right_corner",
+          "left_corner",
+          "right_triangle",
+          "left_triangle",
+          "left_front"
+        ],
+        "top3": [
+          "right_over",
+          "baksen_front",
+          "back_back"
+        ]
+      },
+      "lossCourses": {
+        "total": 11,
+        "items": [
+          {
+            "id": "right_corner",
+            "name": "ライトコーナー",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "back_back",
+            "name": "バックバック",
+            "count": 1,
+            "ratio": 0.09090909090909091
+          },
+          {
+            "id": "left_corner",
+            "name": "レフトコーナー",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "right_over",
+            "name": "ライトアタッカー越え",
+            "count": 1,
+            "ratio": 0.09090909090909091
+          },
+          {
+            "id": "right_triangle",
+            "name": "ライト三角",
+            "count": 1,
+            "ratio": 0.09090909090909091
+          },
+          {
+            "id": "baksen_front",
+            "name": "バクセン前",
+            "count": 2,
+            "ratio": 0.18181818181818182
+          },
+          {
+            "id": "left_triangle",
+            "name": "レフト三角",
+            "count": 2,
+            "ratio": 0.18181818181818182
+          },
+          {
+            "id": "left_over",
+            "name": "レフトアタッカー越え",
+            "count": 2,
+            "ratio": 0.18181818181818182
+          },
+          {
+            "id": "right_front",
+            "name": "ライトアタッカー前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_front",
+            "name": "レフトアタッカー前",
+            "count": 2,
+            "ratio": 0.18181818181818182
+          },
+          {
+            "id": "setter_front",
+            "name": "セッター前",
+            "count": 0,
+            "ratio": 0.0
+          }
+        ],
+        "rankedIds": [
+          "baksen_front",
+          "left_triangle",
+          "left_over",
+          "left_front",
+          "back_back",
+          "right_over",
+          "right_triangle"
+        ],
+        "top3": [
+          "baksen_front",
+          "left_triangle",
+          "left_over"
+        ]
+      },
+      "opponentMistakes": {
+        "total": 16,
+        "perMatchTotal": 16.0,
+        "items": [
+          {
+            "id": "dori",
+            "name": "ドリ",
+            "count": 3,
+            "ratio": 0.1875,
+            "perMatch": 3.0
+          },
+          {
+            "id": "uchikomi",
+            "name": "打ち込み",
+            "count": 3,
+            "ratio": 0.1875,
+            "perMatch": 3.0
+          },
+          {
+            "id": "out",
+            "name": "アウト",
+            "count": 0,
+            "ratio": 0.0,
+            "perMatch": 0.0
+          },
+          {
+            "id": "omiai",
+            "name": "お見合い",
+            "count": 0,
+            "ratio": 0.0,
+            "perMatch": 0.0
+          },
+          {
+            "id": "serve_miss",
+            "name": "サーブミス",
+            "count": 3,
+            "ratio": 0.1875,
+            "perMatch": 3.0
+          },
+          {
+            "id": "receive_miss",
+            "name": "レシーブミス",
+            "count": 5,
+            "ratio": 0.3125,
+            "perMatch": 5.0
+          },
+          {
+            "id": "pass_miss",
+            "name": "パスミス",
+            "count": 2,
+            "ratio": 0.125,
+            "perMatch": 2.0
+          }
+        ]
+      },
+      "matchIds": [
+        "20261107_太子小"
+      ],
+      "memos": {
+        "score": "・バクセン前、アタッカー越えが狙い目\n・１名、新人っぽい人がいた(2026/11/07)",
+        "loss": "・あまりバックにこないため、三角やバクセン前に要注意"
+      }
+    },
+    {
+      "id": "有松小",
+      "name": "有松小",
+      "order": 6,
+      "record": {
+        "matches": 1,
+        "wins": 1,
+        "losses": 0,
+        "draws": 0,
+        "winRate": 1.0,
+        "setsWon": 3,
+        "setsLost": 0,
+        "setRate": 1.0,
+        "pointsFor": 45,
+        "pointsAgainst": 22,
+        "pointDiff": 23,
+        "myMistakes": 10,
+        "opponentMistakes": 24
+      },
+      "scoreCourses": {
+        "total": 21,
+        "items": [
+          {
+            "id": "right_corner",
+            "name": "ライトコーナー",
+            "count": 1,
+            "ratio": 0.047619047619047616
+          },
+          {
+            "id": "back_back",
+            "name": "バックバック",
+            "count": 4,
+            "ratio": 0.19047619047619047
+          },
+          {
+            "id": "left_corner",
+            "name": "レフトコーナー",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "right_over",
+            "name": "ライトアタッカー越え",
+            "count": 4,
+            "ratio": 0.19047619047619047
+          },
+          {
+            "id": "right_triangle",
+            "name": "ライト三角",
+            "count": 5,
+            "ratio": 0.23809523809523808
+          },
+          {
+            "id": "baksen_front",
+            "name": "バクセン前",
+            "count": 2,
+            "ratio": 0.09523809523809523
+          },
+          {
+            "id": "left_triangle",
+            "name": "レフト三角",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_over",
+            "name": "レフトアタッカー越え",
+            "count": 1,
+            "ratio": 0.047619047619047616
+          },
+          {
+            "id": "right_front",
+            "name": "ライトアタッカー前",
+            "count": 3,
+            "ratio": 0.14285714285714285
+          },
+          {
+            "id": "left_front",
+            "name": "レフトアタッカー前",
+            "count": 1,
+            "ratio": 0.047619047619047616
+          },
+          {
+            "id": "setter_front",
+            "name": "セッター前",
+            "count": 0,
+            "ratio": 0.0
+          }
+        ],
+        "rankedIds": [
+          "right_triangle",
+          "back_back",
+          "right_over",
+          "right_front",
+          "baksen_front",
+          "right_corner",
+          "left_over",
+          "left_front"
+        ],
+        "top3": [
+          "right_triangle",
+          "back_back",
+          "right_over"
+        ]
+      },
+      "lossCourses": {
+        "total": 12,
+        "items": [
+          {
+            "id": "right_corner",
+            "name": "ライトコーナー",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "back_back",
+            "name": "バックバック",
+            "count": 4,
+            "ratio": 0.3333333333333333
+          },
+          {
+            "id": "left_corner",
+            "name": "レフトコーナー",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "right_over",
+            "name": "ライトアタッカー越え",
+            "count": 1,
+            "ratio": 0.08333333333333333
+          },
+          {
+            "id": "right_triangle",
+            "name": "ライト三角",
+            "count": 1,
+            "ratio": 0.08333333333333333
+          },
+          {
+            "id": "baksen_front",
+            "name": "バクセン前",
+            "count": 1,
+            "ratio": 0.08333333333333333
+          },
+          {
+            "id": "left_triangle",
+            "name": "レフト三角",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_over",
+            "name": "レフトアタッカー越え",
+            "count": 3,
+            "ratio": 0.25
+          },
+          {
+            "id": "right_front",
+            "name": "ライトアタッカー前",
+            "count": 2,
+            "ratio": 0.16666666666666666
+          },
+          {
+            "id": "left_front",
+            "name": "レフトアタッカー前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "setter_front",
+            "name": "セッター前",
+            "count": 0,
+            "ratio": 0.0
+          }
+        ],
+        "rankedIds": [
+          "back_back",
+          "left_over",
+          "right_front",
+          "right_over",
+          "right_triangle",
+          "baksen_front"
+        ],
+        "top3": [
+          "back_back",
+          "left_over",
+          "right_front"
+        ]
+      },
+      "opponentMistakes": {
+        "total": 24,
+        "perMatchTotal": 24.0,
+        "items": [
+          {
+            "id": "dori",
+            "name": "ドリ",
+            "count": 1,
+            "ratio": 0.041666666666666664,
+            "perMatch": 1.0
+          },
+          {
+            "id": "uchikomi",
+            "name": "打ち込み",
+            "count": 2,
+            "ratio": 0.08333333333333333,
+            "perMatch": 2.0
+          },
+          {
+            "id": "out",
+            "name": "アウト",
+            "count": 5,
+            "ratio": 0.20833333333333334,
+            "perMatch": 5.0
+          },
+          {
+            "id": "omiai",
+            "name": "お見合い",
+            "count": 0,
+            "ratio": 0.0,
+            "perMatch": 0.0
+          },
+          {
+            "id": "serve_miss",
+            "name": "サーブミス",
+            "count": 2,
+            "ratio": 0.08333333333333333,
+            "perMatch": 2.0
+          },
+          {
+            "id": "receive_miss",
+            "name": "レシーブミス",
+            "count": 10,
+            "ratio": 0.4166666666666667,
+            "perMatch": 10.0
+          },
+          {
+            "id": "pass_miss",
+            "name": "パスミス",
+            "count": 4,
+            "ratio": 0.16666666666666666,
+            "perMatch": 4.0
+          }
+        ]
+      },
+      "matchIds": [
+        "20261114_有松小"
+      ],
+      "memos": {
+        "score": "・アタックの強い人でない側のアタック周りが狙い目",
+        "loss": "・１名のみアタックが強い人がいる"
+      }
+    },
+    {
+      "id": "神の倉小",
+      "name": "神の倉小",
+      "order": 7,
+      "record": {
+        "matches": 1,
+        "wins": 1,
+        "losses": 0,
+        "draws": 0,
+        "winRate": 1.0,
+        "setsWon": 2,
+        "setsLost": 1,
+        "setRate": 0.6666666666666666,
+        "pointsFor": 38,
+        "pointsAgainst": 35,
+        "pointDiff": 3,
+        "myMistakes": 23,
+        "opponentMistakes": 21
+      },
+      "scoreCourses": {
+        "total": 17,
+        "items": [
+          {
+            "id": "right_corner",
+            "name": "ライトコーナー",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "back_back",
+            "name": "バックバック",
+            "count": 5,
+            "ratio": 0.29411764705882354
+          },
+          {
+            "id": "left_corner",
+            "name": "レフトコーナー",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "right_over",
+            "name": "ライトアタッカー越え",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "right_triangle",
+            "name": "ライト三角",
+            "count": 1,
+            "ratio": 0.058823529411764705
+          },
+          {
+            "id": "baksen_front",
+            "name": "バクセン前",
+            "count": 2,
+            "ratio": 0.11764705882352941
+          },
+          {
+            "id": "left_triangle",
+            "name": "レフト三角",
+            "count": 1,
+            "ratio": 0.058823529411764705
+          },
+          {
+            "id": "left_over",
+            "name": "レフトアタッカー越え",
+            "count": 6,
+            "ratio": 0.35294117647058826
+          },
+          {
+            "id": "right_front",
+            "name": "ライトアタッカー前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_front",
+            "name": "レフトアタッカー前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "setter_front",
+            "name": "セッター前",
+            "count": 2,
+            "ratio": 0.11764705882352941
+          }
+        ],
+        "rankedIds": [
+          "left_over",
+          "back_back",
+          "baksen_front",
+          "setter_front",
+          "right_triangle",
+          "left_triangle"
+        ],
+        "top3": [
+          "left_over",
+          "back_back",
+          "baksen_front"
+        ]
+      },
+      "lossCourses": {
+        "total": 12,
+        "items": [
+          {
+            "id": "right_corner",
+            "name": "ライトコーナー",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "back_back",
+            "name": "バックバック",
+            "count": 2,
+            "ratio": 0.16666666666666666
+          },
+          {
+            "id": "left_corner",
+            "name": "レフトコーナー",
+            "count": 2,
+            "ratio": 0.16666666666666666
+          },
+          {
+            "id": "right_over",
+            "name": "ライトアタッカー越え",
+            "count": 1,
+            "ratio": 0.08333333333333333
+          },
+          {
+            "id": "right_triangle",
+            "name": "ライト三角",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "baksen_front",
+            "name": "バクセン前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_triangle",
+            "name": "レフト三角",
+            "count": 1,
+            "ratio": 0.08333333333333333
+          },
+          {
+            "id": "left_over",
+            "name": "レフトアタッカー越え",
+            "count": 3,
+            "ratio": 0.25
+          },
+          {
+            "id": "right_front",
+            "name": "ライトアタッカー前",
+            "count": 2,
+            "ratio": 0.16666666666666666
+          },
+          {
+            "id": "left_front",
+            "name": "レフトアタッカー前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "setter_front",
+            "name": "セッター前",
+            "count": 1,
+            "ratio": 0.08333333333333333
+          }
+        ],
+        "rankedIds": [
+          "left_over",
+          "back_back",
+          "left_corner",
+          "right_front",
+          "right_over",
+          "left_triangle",
+          "setter_front"
+        ],
+        "top3": [
+          "left_over",
+          "back_back",
+          "left_corner"
+        ]
+      },
+      "opponentMistakes": {
+        "total": 21,
+        "perMatchTotal": 21.0,
+        "items": [
+          {
+            "id": "dori",
+            "name": "ドリ",
+            "count": 5,
+            "ratio": 0.23809523809523808,
+            "perMatch": 5.0
+          },
+          {
+            "id": "uchikomi",
+            "name": "打ち込み",
+            "count": 5,
+            "ratio": 0.23809523809523808,
+            "perMatch": 5.0
+          },
+          {
+            "id": "out",
+            "name": "アウト",
+            "count": 1,
+            "ratio": 0.047619047619047616,
+            "perMatch": 1.0
+          },
+          {
+            "id": "omiai",
+            "name": "お見合い",
+            "count": 0,
+            "ratio": 0.0,
+            "perMatch": 0.0
+          },
+          {
+            "id": "serve_miss",
+            "name": "サーブミス",
+            "count": 3,
+            "ratio": 0.14285714285714285,
+            "perMatch": 3.0
+          },
+          {
+            "id": "receive_miss",
+            "name": "レシーブミス",
+            "count": 5,
+            "ratio": 0.23809523809523808,
+            "perMatch": 5.0
+          },
+          {
+            "id": "pass_miss",
+            "name": "パスミス",
+            "count": 2,
+            "ratio": 0.09523809523809523,
+            "perMatch": 2.0
+          }
+        ]
+      },
+      "matchIds": [
+        "20261121_神の倉小"
+      ],
+      "memos": {
+        "score": "・アタッカー全員ミス多い",
+        "loss": "・ピンクの前チョンに要注意"
+      }
+    },
+    {
+      "id": "千鳥ヶ丘中",
+      "name": "千鳥ヶ丘中",
+      "order": 8,
+      "record": {
+        "matches": 1,
+        "wins": 1,
+        "losses": 0,
+        "draws": 0,
+        "winRate": 1.0,
+        "setsWon": 2,
+        "setsLost": 1,
+        "setRate": 0.6666666666666666,
+        "pointsFor": 36,
+        "pointsAgainst": 31,
+        "pointDiff": 5,
+        "myMistakes": 22,
+        "opponentMistakes": 15
+      },
+      "scoreCourses": {
+        "total": 21,
+        "items": [
+          {
+            "id": "right_corner",
+            "name": "ライトコーナー",
+            "count": 3,
+            "ratio": 0.14285714285714285
+          },
+          {
+            "id": "back_back",
+            "name": "バックバック",
+            "count": 4,
+            "ratio": 0.19047619047619047
+          },
+          {
+            "id": "left_corner",
+            "name": "レフトコーナー",
+            "count": 2,
+            "ratio": 0.09523809523809523
+          },
+          {
+            "id": "right_over",
+            "name": "ライトアタッカー越え",
+            "count": 9,
+            "ratio": 0.42857142857142855
+          },
+          {
+            "id": "right_triangle",
+            "name": "ライト三角",
+            "count": 1,
+            "ratio": 0.047619047619047616
+          },
+          {
+            "id": "baksen_front",
+            "name": "バクセン前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_triangle",
+            "name": "レフト三角",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_over",
+            "name": "レフトアタッカー越え",
+            "count": 2,
+            "ratio": 0.09523809523809523
+          },
+          {
+            "id": "right_front",
+            "name": "ライトアタッカー前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_front",
+            "name": "レフトアタッカー前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "setter_front",
+            "name": "セッター前",
+            "count": 0,
+            "ratio": 0.0
+          }
+        ],
+        "rankedIds": [
+          "right_over",
+          "back_back",
+          "right_corner",
+          "left_corner",
+          "left_over",
+          "right_triangle"
+        ],
+        "top3": [
+          "right_over",
+          "back_back",
+          "right_corner"
+        ]
+      },
+      "lossCourses": {
+        "total": 9,
+        "items": [
+          {
+            "id": "right_corner",
+            "name": "ライトコーナー",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "back_back",
+            "name": "バックバック",
+            "count": 1,
+            "ratio": 0.1111111111111111
+          },
+          {
+            "id": "left_corner",
+            "name": "レフトコーナー",
+            "count": 1,
+            "ratio": 0.1111111111111111
+          },
+          {
+            "id": "right_over",
+            "name": "ライトアタッカー越え",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "right_triangle",
+            "name": "ライト三角",
+            "count": 1,
+            "ratio": 0.1111111111111111
+          },
+          {
+            "id": "baksen_front",
+            "name": "バクセン前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_triangle",
+            "name": "レフト三角",
+            "count": 3,
+            "ratio": 0.3333333333333333
+          },
+          {
+            "id": "left_over",
+            "name": "レフトアタッカー越え",
+            "count": 1,
+            "ratio": 0.1111111111111111
+          },
+          {
+            "id": "right_front",
+            "name": "ライトアタッカー前",
+            "count": 2,
+            "ratio": 0.2222222222222222
+          },
+          {
+            "id": "left_front",
+            "name": "レフトアタッカー前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "setter_front",
+            "name": "セッター前",
+            "count": 0,
+            "ratio": 0.0
+          }
+        ],
+        "rankedIds": [
+          "left_triangle",
+          "right_front",
+          "back_back",
+          "left_corner",
+          "right_triangle",
+          "left_over"
+        ],
+        "top3": [
+          "left_triangle",
+          "right_front",
+          "back_back"
+        ]
+      },
+      "opponentMistakes": {
+        "total": 15,
+        "perMatchTotal": 15.0,
+        "items": [
+          {
+            "id": "dori",
+            "name": "ドリ",
+            "count": 1,
+            "ratio": 0.06666666666666667,
+            "perMatch": 1.0
+          },
+          {
+            "id": "uchikomi",
+            "name": "打ち込み",
+            "count": 0,
+            "ratio": 0.0,
+            "perMatch": 0.0
+          },
+          {
+            "id": "out",
+            "name": "アウト",
+            "count": 4,
+            "ratio": 0.26666666666666666,
+            "perMatch": 4.0
+          },
+          {
+            "id": "omiai",
+            "name": "お見合い",
+            "count": 0,
+            "ratio": 0.0,
+            "perMatch": 0.0
+          },
+          {
+            "id": "serve_miss",
+            "name": "サーブミス",
+            "count": 4,
+            "ratio": 0.26666666666666666,
+            "perMatch": 4.0
+          },
+          {
+            "id": "receive_miss",
+            "name": "レシーブミス",
+            "count": 1,
+            "ratio": 0.06666666666666667,
+            "perMatch": 1.0
+          },
+          {
+            "id": "pass_miss",
+            "name": "パスミス",
+            "count": 5,
+            "ratio": 0.3333333333333333,
+            "perMatch": 5.0
+          }
+        ]
+      },
+      "matchIds": [
+        "20261128_千鳥ヶ丘中"
+      ],
+      "memos": {
+        "score": "・くねくね君はドリしがち",
+        "loss": "・ダンプくんのアタックは速い"
+      }
+    },
+    {
+      "id": "南陵小",
+      "name": "南陵小",
+      "order": 9,
+      "record": {
+        "matches": 1,
+        "wins": 1,
+        "losses": 0,
+        "draws": 0,
+        "winRate": 1.0,
+        "setsWon": 2,
+        "setsLost": 0,
+        "setRate": 1.0,
+        "pointsFor": 30,
+        "pointsAgainst": 23,
+        "pointDiff": 7,
+        "myMistakes": 16,
+        "opponentMistakes": 20
+      },
+      "scoreCourses": {
+        "total": 10,
+        "items": [
+          {
+            "id": "right_corner",
+            "name": "ライトコーナー",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "back_back",
+            "name": "バックバック",
+            "count": 3,
+            "ratio": 0.3
+          },
+          {
+            "id": "left_corner",
+            "name": "レフトコーナー",
+            "count": 1,
+            "ratio": 0.1
+          },
+          {
+            "id": "right_over",
+            "name": "ライトアタッカー越え",
+            "count": 2,
+            "ratio": 0.2
+          },
+          {
+            "id": "right_triangle",
+            "name": "ライト三角",
+            "count": 1,
+            "ratio": 0.1
+          },
+          {
+            "id": "baksen_front",
+            "name": "バクセン前",
+            "count": 1,
+            "ratio": 0.1
+          },
+          {
+            "id": "left_triangle",
+            "name": "レフト三角",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_over",
+            "name": "レフトアタッカー越え",
+            "count": 1,
+            "ratio": 0.1
+          },
+          {
+            "id": "right_front",
+            "name": "ライトアタッカー前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_front",
+            "name": "レフトアタッカー前",
+            "count": 1,
+            "ratio": 0.1
+          },
+          {
+            "id": "setter_front",
+            "name": "セッター前",
+            "count": 0,
+            "ratio": 0.0
+          }
+        ],
+        "rankedIds": [
+          "back_back",
+          "right_over",
+          "left_corner",
+          "right_triangle",
+          "baksen_front",
+          "left_over",
+          "left_front"
+        ],
+        "top3": [
+          "back_back",
+          "right_over",
+          "left_corner"
+        ]
+      },
+      "lossCourses": {
+        "total": 7,
+        "items": [
+          {
+            "id": "right_corner",
+            "name": "ライトコーナー",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "back_back",
+            "name": "バックバック",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_corner",
+            "name": "レフトコーナー",
+            "count": 1,
+            "ratio": 0.14285714285714285
+          },
+          {
+            "id": "right_over",
+            "name": "ライトアタッカー越え",
+            "count": 1,
+            "ratio": 0.14285714285714285
+          },
+          {
+            "id": "right_triangle",
+            "name": "ライト三角",
+            "count": 1,
+            "ratio": 0.14285714285714285
+          },
+          {
+            "id": "baksen_front",
+            "name": "バクセン前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_triangle",
+            "name": "レフト三角",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_over",
+            "name": "レフトアタッカー越え",
+            "count": 1,
+            "ratio": 0.14285714285714285
+          },
+          {
+            "id": "right_front",
+            "name": "ライトアタッカー前",
+            "count": 1,
+            "ratio": 0.14285714285714285
+          },
+          {
+            "id": "left_front",
+            "name": "レフトアタッカー前",
+            "count": 2,
+            "ratio": 0.2857142857142857
+          },
+          {
+            "id": "setter_front",
+            "name": "セッター前",
+            "count": 0,
+            "ratio": 0.0
+          }
+        ],
+        "rankedIds": [
+          "left_front",
+          "left_corner",
+          "right_over",
+          "right_triangle",
+          "left_over",
+          "right_front"
+        ],
+        "top3": [
+          "left_front",
+          "left_corner",
+          "right_over"
+        ]
+      },
+      "opponentMistakes": {
+        "total": 20,
+        "perMatchTotal": 20.0,
+        "items": [
+          {
+            "id": "dori",
+            "name": "ドリ",
+            "count": 2,
+            "ratio": 0.1,
+            "perMatch": 2.0
+          },
+          {
+            "id": "uchikomi",
+            "name": "打ち込み",
+            "count": 2,
+            "ratio": 0.1,
+            "perMatch": 2.0
+          },
+          {
+            "id": "out",
+            "name": "アウト",
+            "count": 8,
+            "ratio": 0.4,
+            "perMatch": 8.0
+          },
+          {
+            "id": "omiai",
+            "name": "お見合い",
+            "count": 0,
+            "ratio": 0.0,
+            "perMatch": 0.0
+          },
+          {
+            "id": "serve_miss",
+            "name": "サーブミス",
+            "count": 2,
+            "ratio": 0.1,
+            "perMatch": 2.0
+          },
+          {
+            "id": "receive_miss",
+            "name": "レシーブミス",
+            "count": 4,
+            "ratio": 0.2,
+            "perMatch": 4.0
+          },
+          {
+            "id": "pass_miss",
+            "name": "パスミス",
+            "count": 2,
+            "ratio": 0.1,
+            "perMatch": 2.0
+          }
+        ]
+      },
+      "matchIds": [
+        "20261204_南陵小"
+      ],
+      "memos": {
+        "score": "・バスケくんは打ち込みがち\n・ショートカットのネイビー長ジャージが穴",
+        "loss": "・バスケくんはジャンプしてアタックするまで動かないこと"
+      }
+    },
+    {
+      "id": "神の倉中",
+      "name": "神の倉中",
+      "order": 10,
+      "record": {
+        "matches": 1,
+        "wins": 0,
+        "losses": 0,
+        "draws": 1,
+        "winRate": 0.0,
+        "setsWon": 1,
+        "setsLost": 1,
+        "setRate": 0.5,
+        "pointsFor": 29,
+        "pointsAgainst": 26,
+        "pointDiff": 3,
+        "myMistakes": 15,
+        "opponentMistakes": 14
+      },
+      "scoreCourses": {
+        "total": 15,
+        "items": [
+          {
+            "id": "right_corner",
+            "name": "ライトコーナー",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "back_back",
+            "name": "バックバック",
+            "count": 3,
+            "ratio": 0.2
+          },
+          {
+            "id": "left_corner",
+            "name": "レフトコーナー",
+            "count": 2,
+            "ratio": 0.13333333333333333
+          },
+          {
+            "id": "right_over",
+            "name": "ライトアタッカー越え",
+            "count": 1,
+            "ratio": 0.06666666666666667
+          },
+          {
+            "id": "right_triangle",
+            "name": "ライト三角",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "baksen_front",
+            "name": "バクセン前",
+            "count": 5,
+            "ratio": 0.3333333333333333
+          },
+          {
+            "id": "left_triangle",
+            "name": "レフト三角",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_over",
+            "name": "レフトアタッカー越え",
+            "count": 2,
+            "ratio": 0.13333333333333333
+          },
+          {
+            "id": "right_front",
+            "name": "ライトアタッカー前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_front",
+            "name": "レフトアタッカー前",
+            "count": 1,
+            "ratio": 0.06666666666666667
+          },
+          {
+            "id": "setter_front",
+            "name": "セッター前",
+            "count": 1,
+            "ratio": 0.06666666666666667
+          }
+        ],
+        "rankedIds": [
+          "baksen_front",
+          "back_back",
+          "left_corner",
+          "left_over",
+          "right_over",
+          "left_front",
+          "setter_front"
+        ],
+        "top3": [
+          "baksen_front",
+          "back_back",
+          "left_corner"
+        ]
+      },
+      "lossCourses": {
+        "total": 11,
+        "items": [
+          {
+            "id": "right_corner",
+            "name": "ライトコーナー",
+            "count": 1,
+            "ratio": 0.09090909090909091
+          },
+          {
+            "id": "back_back",
+            "name": "バックバック",
+            "count": 1,
+            "ratio": 0.09090909090909091
+          },
+          {
+            "id": "left_corner",
+            "name": "レフトコーナー",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "right_over",
+            "name": "ライトアタッカー越え",
+            "count": 2,
+            "ratio": 0.18181818181818182
+          },
+          {
+            "id": "right_triangle",
+            "name": "ライト三角",
+            "count": 1,
+            "ratio": 0.09090909090909091
+          },
+          {
+            "id": "baksen_front",
+            "name": "バクセン前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_triangle",
+            "name": "レフト三角",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_over",
+            "name": "レフトアタッカー越え",
+            "count": 4,
+            "ratio": 0.36363636363636365
+          },
+          {
+            "id": "right_front",
+            "name": "ライトアタッカー前",
+            "count": 0,
+            "ratio": 0.0
+          },
+          {
+            "id": "left_front",
+            "name": "レフトアタッカー前",
+            "count": 2,
+            "ratio": 0.18181818181818182
+          },
+          {
+            "id": "setter_front",
+            "name": "セッター前",
+            "count": 0,
+            "ratio": 0.0
+          }
+        ],
+        "rankedIds": [
+          "left_over",
+          "right_over",
+          "left_front",
+          "right_corner",
+          "back_back",
+          "right_triangle"
+        ],
+        "top3": [
+          "left_over",
+          "right_over",
+          "left_front"
+        ]
+      },
+      "opponentMistakes": {
+        "total": 14,
+        "perMatchTotal": 14.0,
+        "items": [
+          {
+            "id": "dori",
+            "name": "ドリ",
+            "count": 5,
+            "ratio": 0.35714285714285715,
+            "perMatch": 5.0
+          },
+          {
+            "id": "uchikomi",
+            "name": "打ち込み",
+            "count": 1,
+            "ratio": 0.07142857142857142,
+            "perMatch": 1.0
+          },
+          {
+            "id": "out",
+            "name": "アウト",
+            "count": 3,
+            "ratio": 0.21428571428571427,
+            "perMatch": 3.0
+          },
+          {
+            "id": "omiai",
+            "name": "お見合い",
+            "count": 0,
+            "ratio": 0.0,
+            "perMatch": 0.0
+          },
+          {
+            "id": "serve_miss",
+            "name": "サーブミス",
+            "count": 2,
+            "ratio": 0.14285714285714285,
+            "perMatch": 2.0
+          },
+          {
+            "id": "receive_miss",
+            "name": "レシーブミス",
+            "count": 3,
+            "ratio": 0.21428571428571427,
+            "perMatch": 3.0
+          },
+          {
+            "id": "pass_miss",
+            "name": "パスミス",
+            "count": 0,
+            "ratio": 0.0,
+            "perMatch": 0.0
+          }
+        ]
+      },
+      "matchIds": [
+        "20261205_神の倉中"
+      ],
+      "memos": {
+        "score": "・新しめの人がいるため、そこを狙う(2026/12/6)\n・バクセンにグレイの弱めの人が入るときは狙い目",
+        "loss": "・サムライと白髪はワイパーするため、アタック直前まで動かない"
+      }
+    }
+  ]
+}
