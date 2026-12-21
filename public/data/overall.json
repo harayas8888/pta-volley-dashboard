@@ -1,19 +1,19 @@
 {
   "teamName": "東陵中",
   "record": {
-    "matches": 11,
-    "wins": 7,
-    "losses": 3,
-    "draws": 1,
-    "winRate": 0.6363636363636364,
-    "setsWon": 17,
-    "setsLost": 14,
-    "setRate": 0.5483870967741935,
-    "pointsFor": 405,
-    "pointsAgainst": 373,
-    "pointDiff": 32,
-    "myMistakes": 211,
-    "opponentMistakes": 204
+    "matches": 15,
+    "wins": 8,
+    "losses": 5,
+    "draws": 2,
+    "winRate": 0.5333333333333333,
+    "setsWon": 19,
+    "setsLost": 17,
+    "setRate": 0.5277777777777778,
+    "pointsFor": 464,
+    "pointsAgainst": 452,
+    "pointDiff": 12,
+    "myMistakes": 237,
+    "opponentMistakes": 238
   },
   "schoolRecords": [
     {
@@ -172,89 +172,123 @@
     {
       "id": "神の倉中",
       "name": "神の倉中",
-      "matches": 1,
+      "matches": 2,
       "wins": 0,
-      "losses": 0,
+      "losses": 1,
       "draws": 1,
       "winRate": 0.0,
       "setsWon": 1,
-      "setsLost": 1,
-      "setRate": 0.5,
-      "pointsFor": 29,
-      "pointsAgainst": 26,
+      "setsLost": 2,
+      "setRate": 0.3333333333333333,
+      "pointsFor": 42,
+      "pointsAgainst": 41,
+      "pointDiff": 1,
+      "myMistakes": 22,
+      "opponentMistakes": 21
+    },
+    {
+      "id": "大高北小",
+      "name": "大高北小",
+      "matches": 1,
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "winRate": 1.0,
+      "setsWon": 1,
+      "setsLost": 0,
+      "setRate": 1.0,
+      "pointsFor": 14,
+      "pointsAgainst": 11,
       "pointDiff": 3,
-      "myMistakes": 15,
-      "opponentMistakes": 14
+      "myMistakes": 3,
+      "opponentMistakes": 9
+    },
+    {
+      "id": "扇台中",
+      "name": "扇台中",
+      "matches": 2,
+      "wins": 0,
+      "losses": 1,
+      "draws": 1,
+      "winRate": 0.0,
+      "setsWon": 1,
+      "setsLost": 2,
+      "setRate": 0.3333333333333333,
+      "pointsFor": 32,
+      "pointsAgainst": 53,
+      "pointDiff": -21,
+      "myMistakes": 16,
+      "opponentMistakes": 18
     }
   ],
   "scoreCourses": {
-    "total": 201,
+    "total": 226,
     "items": [
       {
         "id": "right_corner",
         "name": "ライトコーナー",
         "count": 9,
-        "ratio": 0.04477611940298507
+        "ratio": 0.03982300884955752
       },
       {
         "id": "back_back",
         "name": "バックバック",
-        "count": 55,
-        "ratio": 0.2736318407960199
+        "count": 64,
+        "ratio": 0.2831858407079646
       },
       {
         "id": "left_corner",
         "name": "レフトコーナー",
-        "count": 8,
-        "ratio": 0.03980099502487562
+        "count": 11,
+        "ratio": 0.048672566371681415
       },
       {
         "id": "right_over",
         "name": "ライトアタッカー越え",
         "count": 35,
-        "ratio": 0.17412935323383086
+        "ratio": 0.15486725663716813
       },
       {
         "id": "right_triangle",
         "name": "ライト三角",
-        "count": 20,
-        "ratio": 0.09950248756218906
+        "count": 21,
+        "ratio": 0.09292035398230089
       },
       {
         "id": "baksen_front",
         "name": "バクセン前",
-        "count": 22,
-        "ratio": 0.10945273631840796
+        "count": 25,
+        "ratio": 0.11061946902654868
       },
       {
         "id": "left_triangle",
         "name": "レフト三角",
-        "count": 7,
-        "ratio": 0.03482587064676617
+        "count": 9,
+        "ratio": 0.03982300884955752
       },
       {
         "id": "left_over",
         "name": "レフトアタッカー越え",
-        "count": 23,
-        "ratio": 0.11442786069651742
+        "count": 27,
+        "ratio": 0.11946902654867257
       },
       {
         "id": "right_front",
         "name": "ライトアタッカー前",
-        "count": 12,
-        "ratio": 0.05970149253731343
+        "count": 13,
+        "ratio": 0.05752212389380531
       },
       {
         "id": "left_front",
         "name": "レフトアタッカー前",
-        "count": 7,
-        "ratio": 0.03482587064676617
+        "count": 9,
+        "ratio": 0.03982300884955752
       },
       {
         "id": "setter_front",
         "name": "セッター前",
         "count": 3,
-        "ratio": 0.014925373134328358
+        "ratio": 0.01327433628318584
       }
     ],
     "rankedIds": [
@@ -264,8 +298,8 @@
       "baksen_front",
       "right_triangle",
       "right_front",
-      "right_corner",
       "left_corner",
+      "right_corner",
       "left_triangle",
       "left_front",
       "setter_front"
@@ -277,83 +311,83 @@
     ]
   },
   "lossCourses": {
-    "total": 162,
+    "total": 215,
     "items": [
       {
         "id": "right_corner",
         "name": "ライトコーナー",
-        "count": 4,
-        "ratio": 0.024691358024691357
+        "count": 6,
+        "ratio": 0.027906976744186046
       },
       {
         "id": "back_back",
         "name": "バックバック",
-        "count": 46,
-        "ratio": 0.2839506172839506
+        "count": 58,
+        "ratio": 0.26976744186046514
       },
       {
         "id": "left_corner",
         "name": "レフトコーナー",
-        "count": 12,
-        "ratio": 0.07407407407407407
+        "count": 18,
+        "ratio": 0.08372093023255814
       },
       {
         "id": "right_over",
         "name": "ライトアタッカー越え",
-        "count": 16,
-        "ratio": 0.09876543209876543
+        "count": 23,
+        "ratio": 0.10697674418604651
       },
       {
         "id": "right_triangle",
         "name": "ライト三角",
-        "count": 8,
-        "ratio": 0.04938271604938271
+        "count": 11,
+        "ratio": 0.05116279069767442
       },
       {
         "id": "baksen_front",
         "name": "バクセン前",
-        "count": 10,
-        "ratio": 0.06172839506172839
+        "count": 12,
+        "ratio": 0.05581395348837209
       },
       {
         "id": "left_triangle",
         "name": "レフト三角",
-        "count": 8,
-        "ratio": 0.04938271604938271
+        "count": 11,
+        "ratio": 0.05116279069767442
       },
       {
         "id": "left_over",
         "name": "レフトアタッカー越え",
-        "count": 30,
-        "ratio": 0.18518518518518517
+        "count": 39,
+        "ratio": 0.1813953488372093
       },
       {
         "id": "right_front",
         "name": "ライトアタッカー前",
-        "count": 17,
-        "ratio": 0.10493827160493827
+        "count": 21,
+        "ratio": 0.09767441860465116
       },
       {
         "id": "left_front",
         "name": "レフトアタッカー前",
-        "count": 10,
-        "ratio": 0.06172839506172839
+        "count": 13,
+        "ratio": 0.06046511627906977
       },
       {
         "id": "setter_front",
         "name": "セッター前",
-        "count": 1,
-        "ratio": 0.006172839506172839
+        "count": 3,
+        "ratio": 0.013953488372093023
       }
     ],
     "rankedIds": [
       "back_back",
       "left_over",
-      "right_front",
       "right_over",
+      "right_front",
       "left_corner",
-      "baksen_front",
       "left_front",
+      "baksen_front",
       "right_triangle",
       "left_triangle",
       "right_corner",
@@ -362,61 +396,61 @@
     "top3": [
       "back_back",
       "left_over",
-      "right_front"
+      "right_over"
     ]
   },
   "opponentMistakes": {
-    "total": 204,
-    "perMatchTotal": 18.545454545454547,
+    "total": 238,
+    "perMatchTotal": 15.866666666666667,
     "items": [
       {
         "id": "dori",
         "name": "ドリ",
-        "count": 33,
-        "ratio": 0.16176470588235295,
-        "perMatch": 3.0
+        "count": 40,
+        "ratio": 0.16806722689075632,
+        "perMatch": 2.6666666666666665
       },
       {
         "id": "uchikomi",
         "name": "打ち込み",
-        "count": 27,
-        "ratio": 0.1323529411764706,
-        "perMatch": 2.4545454545454546
+        "count": 32,
+        "ratio": 0.13445378151260504,
+        "perMatch": 2.1333333333333333
       },
       {
         "id": "out",
         "name": "アウト",
-        "count": 36,
-        "ratio": 0.17647058823529413,
-        "perMatch": 3.272727272727273
+        "count": 41,
+        "ratio": 0.1722689075630252,
+        "perMatch": 2.7333333333333334
       },
       {
         "id": "omiai",
         "name": "お見合い",
         "count": 3,
-        "ratio": 0.014705882352941176,
-        "perMatch": 0.2727272727272727
+        "ratio": 0.012605042016806723,
+        "perMatch": 0.2
       },
       {
         "id": "serve_miss",
         "name": "サーブミス",
-        "count": 39,
-        "ratio": 0.19117647058823528,
-        "perMatch": 3.5454545454545454
+        "count": 44,
+        "ratio": 0.18487394957983194,
+        "perMatch": 2.933333333333333
       },
       {
         "id": "receive_miss",
         "name": "レシーブミス",
-        "count": 48,
+        "count": 56,
         "ratio": 0.23529411764705882,
-        "perMatch": 4.363636363636363
+        "perMatch": 3.7333333333333334
       },
       {
         "id": "pass_miss",
         "name": "パスミス",
-        "count": 18,
-        "ratio": 0.08823529411764706,
-        "perMatch": 1.6363636363636365
+        "count": 22,
+        "ratio": 0.09243697478991597,
+        "perMatch": 1.4666666666666666
       }
     ]
   },

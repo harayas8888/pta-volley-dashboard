@@ -329,99 +329,219 @@
         "pass_miss": 0
       },
       "opponentMistakeTotal": 14
+    },
+    {
+      "id": "20261212_大高北小",
+      "order": 12,
+      "date": "2026-12-12",
+      "school": "大高北小",
+      "result": "win",
+      "scoreText": "①14-11",
+      "pointsFor": 14,
+      "pointsAgainst": 11,
+      "mistakes": {
+        "dori": 1,
+        "uchikomi": 1,
+        "out": 0,
+        "omiai": 1,
+        "serve_miss": 0,
+        "receive_miss": 0,
+        "pass_miss": 0
+      },
+      "mistakeTotal": 3,
+      "opponentMistakes": {
+        "dori": 2,
+        "uchikomi": 1,
+        "out": 1,
+        "omiai": 0,
+        "serve_miss": 0,
+        "receive_miss": 4,
+        "pass_miss": 1
+      },
+      "opponentMistakeTotal": 9
+    },
+    {
+      "id": "20261212_神の倉中",
+      "order": 13,
+      "date": "2026-12-12",
+      "school": "神の倉中",
+      "result": "loss",
+      "scoreText": "①13-15",
+      "pointsFor": 13,
+      "pointsAgainst": 15,
+      "mistakes": {
+        "dori": 1,
+        "uchikomi": 0,
+        "out": 2,
+        "omiai": 0,
+        "serve_miss": 2,
+        "receive_miss": 2,
+        "pass_miss": 0
+      },
+      "mistakeTotal": 7,
+      "opponentMistakes": {
+        "dori": 1,
+        "uchikomi": 1,
+        "out": 2,
+        "omiai": 0,
+        "serve_miss": 1,
+        "receive_miss": 2,
+        "pass_miss": 0
+      },
+      "opponentMistakeTotal": 7
+    },
+    {
+      "id": "20261212_扇台中",
+      "order": 14,
+      "date": "2026-12-12",
+      "school": "扇台中",
+      "result": "loss",
+      "scoreText": "①9-26",
+      "pointsFor": 9,
+      "pointsAgainst": 26,
+      "mistakes": {
+        "dori": 1,
+        "uchikomi": 0,
+        "out": 0,
+        "omiai": 0,
+        "serve_miss": 4,
+        "receive_miss": 2,
+        "pass_miss": 0
+      },
+      "mistakeTotal": 7,
+      "opponentMistakes": {
+        "dori": 1,
+        "uchikomi": 0,
+        "out": 1,
+        "omiai": 0,
+        "serve_miss": 2,
+        "receive_miss": 0,
+        "pass_miss": 0
+      },
+      "opponentMistakeTotal": 4
+    },
+    {
+      "id": "20261219_扇台中",
+      "order": 15,
+      "date": "2026-12-19",
+      "school": "扇台中",
+      "result": "draw",
+      "scoreText": "①8-15 ②15-12",
+      "pointsFor": 23,
+      "pointsAgainst": 27,
+      "mistakes": {
+        "dori": 0,
+        "uchikomi": 1,
+        "out": 1,
+        "omiai": 3,
+        "serve_miss": 0,
+        "receive_miss": 2,
+        "pass_miss": 2
+      },
+      "mistakeTotal": 9,
+      "opponentMistakes": {
+        "dori": 3,
+        "uchikomi": 3,
+        "out": 1,
+        "omiai": 0,
+        "serve_miss": 2,
+        "receive_miss": 2,
+        "pass_miss": 3
+      },
+      "opponentMistakeTotal": 14
     }
   ],
   "mistakes": [
     {
       "id": "dori",
       "name": "ドリ",
-      "total": 39,
-      "perMatch": 3.5454545454545454,
-      "recent3Avg": 3.6666666666666665,
-      "diffFromPrev": -2,
-      "rank": 2,
-      "ratio": 0.1848341232227488
+      "total": 42,
+      "perMatch": 2.8,
+      "recent3Avg": 0.6666666666666666,
+      "diffFromPrev": -1,
+      "rank": 3,
+      "ratio": 0.17721518987341772
     },
     {
       "id": "uchikomi",
       "name": "打ち込み",
-      "total": 37,
-      "perMatch": 3.3636363636363638,
-      "recent3Avg": 2.3333333333333335,
-      "diffFromPrev": -3,
+      "total": 39,
+      "perMatch": 2.6,
+      "recent3Avg": 0.3333333333333333,
+      "diffFromPrev": 1,
       "rank": 4,
-      "ratio": 0.17535545023696683
+      "ratio": 0.16455696202531644
     },
     {
       "id": "out",
       "name": "アウト",
-      "total": 23,
-      "perMatch": 2.090909090909091,
+      "total": 26,
+      "perMatch": 1.7333333333333334,
       "recent3Avg": 1.0,
-      "diffFromPrev": -1,
+      "diffFromPrev": 1,
       "rank": 6,
-      "ratio": 0.10900473933649289
+      "ratio": 0.10970464135021098
     },
     {
       "id": "omiai",
       "name": "お見合い",
-      "total": 7,
-      "perMatch": 0.6363636363636364,
-      "recent3Avg": 0.3333333333333333,
-      "diffFromPrev": 0,
+      "total": 11,
+      "perMatch": 0.7333333333333333,
+      "recent3Avg": 1.0,
+      "diffFromPrev": 3,
       "rank": 7,
-      "ratio": 0.03317535545023697
+      "ratio": 0.046413502109704644
     },
     {
       "id": "serve_miss",
       "name": "サーブミス",
-      "total": 41,
-      "perMatch": 3.727272727272727,
-      "recent3Avg": 3.6666666666666665,
-      "diffFromPrev": 1,
+      "total": 47,
+      "perMatch": 3.1333333333333333,
+      "recent3Avg": 2.0,
+      "diffFromPrev": -4,
       "rank": 1,
-      "ratio": 0.1943127962085308
+      "ratio": 0.19831223628691982
     },
     {
       "id": "receive_miss",
       "name": "レシーブミス",
-      "total": 38,
-      "perMatch": 3.4545454545454546,
-      "recent3Avg": 4.0,
-      "diffFromPrev": 2,
-      "rank": 3,
-      "ratio": 0.18009478672985782
+      "total": 44,
+      "perMatch": 2.933333333333333,
+      "recent3Avg": 2.0,
+      "diffFromPrev": 0,
+      "rank": 2,
+      "ratio": 0.18565400843881857
     },
     {
       "id": "pass_miss",
       "name": "パスミス",
-      "total": 26,
-      "perMatch": 2.3636363636363638,
-      "recent3Avg": 2.6666666666666665,
+      "total": 28,
+      "perMatch": 1.8666666666666667,
+      "recent3Avg": 0.6666666666666666,
       "diffFromPrev": 2,
       "rank": 5,
-      "ratio": 0.12322274881516587
+      "ratio": 0.11814345991561181
     }
   ],
   "rankedIds": [
     "serve_miss",
-    "dori",
     "receive_miss",
+    "dori",
     "uchikomi",
     "pass_miss",
     "out",
     "omiai"
   ],
   "recentMatchIds": [
-    "20261128_千鳥ヶ丘中",
-    "20261204_南陵小",
-    "20261205_神の倉中"
+    "20261212_神の倉中",
+    "20261212_扇台中",
+    "20261219_扇台中"
   ],
   "totals": {
-    "mistakes": 211,
-    "mistakesPerMatch": 19.181818181818183,
-    "pointsFor": 405,
-    "pointsAgainst": 373
+    "mistakes": 237,
+    "mistakesPerMatch": 15.8,
+    "pointsFor": 464,
+    "pointsAgainst": 452
   },
-  "opponentMistakeTotal": 204
+  "opponentMistakeTotal": 238
 }

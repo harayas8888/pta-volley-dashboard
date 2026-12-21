@@ -286,6 +286,79 @@
       "oppSets": 1,
       "result": "draw",
       "scoreText": "①14-15 ③15-11"
+    },
+    {
+      "id": "20261212_大高北小",
+      "order": 12,
+      "date": "2026-12-12",
+      "school": "大高北小",
+      "sets": [
+        {
+          "set": 1,
+          "my": 14,
+          "opp": 11
+        }
+      ],
+      "mySets": 1,
+      "oppSets": 0,
+      "result": "win",
+      "scoreText": "①14-11"
+    },
+    {
+      "id": "20261212_神の倉中",
+      "order": 13,
+      "date": "2026-12-12",
+      "school": "神の倉中",
+      "sets": [
+        {
+          "set": 1,
+          "my": 13,
+          "opp": 15
+        }
+      ],
+      "mySets": 0,
+      "oppSets": 1,
+      "result": "loss",
+      "scoreText": "①13-15"
+    },
+    {
+      "id": "20261212_扇台中",
+      "order": 14,
+      "date": "2026-12-12",
+      "school": "扇台中",
+      "sets": [
+        {
+          "set": 1,
+          "my": 9,
+          "opp": 26
+        }
+      ],
+      "mySets": 0,
+      "oppSets": 1,
+      "result": "loss",
+      "scoreText": "①9-26"
+    },
+    {
+      "id": "20261219_扇台中",
+      "order": 15,
+      "date": "2026-12-19",
+      "school": "扇台中",
+      "sets": [
+        {
+          "set": 1,
+          "my": 8,
+          "opp": 15
+        },
+        {
+          "set": 2,
+          "my": 15,
+          "opp": 12
+        }
+      ],
+      "mySets": 1,
+      "oppSets": 1,
+      "result": "draw",
+      "scoreText": "①8-15 ②15-12"
     }
   ]
 }
