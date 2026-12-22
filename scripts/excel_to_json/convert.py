@@ -211,15 +211,15 @@ def course_block(rallies, key, course_names, matches_n=None):
     return {"total": total, "items": items, "rankedIds": [items[i]["id"] for i in ranked], "top3": [items[i]["id"] for i in ranked[:3]]}
 
 
-def mistake_block(rallies, key, mistake_names, matches_n):
+def mistake_block(rallies, key, mistake_names, sets_n):
     counts = {n: 0 for n in mistake_names}
     for r in rallies:
         if r[key] in counts:
             counts[r[key]] += 1
     total = sum(counts.values())
     items = [{"id": MISTAKE_IDS.get(n, n), "name": n, "count": counts[n], "ratio": ratio(counts[n], total),
-              "perMatch": (counts[n] / matches_n) if matches_n else None} for n in mistake_names]
-    return {"total": total, "perMatchTotal": (total / matches_n) if matches_n else None, "items": items}
+              "perMatch": (counts[n] / sets_n) if sets_n else None} for n in mistake_names]
+    return {"total": total, "perMatchTotal": (total / sets_n) if sets_n else None, "items": items}
 
 
 def record_block(matches, rallies):
@@ -525,12 +525,13 @@ def main():
     for i, name in enumerate(school_names, 1):
         ms = [m for m in matches if m["school"] == name]
         rs = [r for r in rallies if r["school"] == name]
+        sets_n = sum(len(m["sets"]) for m in ms)
         schools.append({
             "id": name, "name": name, "order": i,
             "record": record_block(ms, rs),
             "scoreCourses": course_block(rs, "score_course", course_names),
             "lossCourses": course_block(rs, "loss_course", course_names),     # 画面では未使用(将来拡張用に保持)
-            "opponentMistakes": mistake_block(rs, "opp_miss", mistake_names, len(ms)),
+            "opponentMistakes": mistake_block(rs, "opp_miss", mistake_names, sets_n),
             "matchIds": [m["id"] for m in ms],
             "memos": {"score": sheet_memo(name, "B39"), "loss": sheet_memo(name, "H39")},
         })
@@ -546,7 +547,7 @@ def main():
         "schoolRecords": [{"id": s["id"], "name": s["name"], **s["record"]} for s in schools],
         "scoreCourses": course_block(rallies, "score_course", course_names),
         "lossCourses": course_block(rallies, "loss_course", course_names),
-        "opponentMistakes": mistake_block(rallies, "opp_miss", mistake_names, len(matches)),
+        "opponentMistakes": mistake_block(rallies, "opp_miss", mistake_names, sum(len(m["sets"]) for m in matches)),
         "memos": overall_memos,
     }
     team = build_team(matches, rallies, mistake_names)

@@ -194,49 +194,49 @@
       },
       "opponentMistakes": {
         "total": 24,
-        "perMatchTotal": 12.0,
+        "perMatchTotal": 4.0,
         "items": [
           {
             "id": "dori",
             "name": "ドリ",
             "count": 5,
             "ratio": 0.20833333333333334,
-            "perMatch": 2.5
+            "perMatch": 0.8333333333333334
           },
           {
             "id": "uchikomi",
             "name": "打ち込み",
             "count": 3,
             "ratio": 0.125,
-            "perMatch": 1.5
+            "perMatch": 0.5
           },
           {
             "id": "out",
             "name": "アウト",
             "count": 5,
             "ratio": 0.20833333333333334,
-            "perMatch": 2.5
+            "perMatch": 0.8333333333333334
           },
           {
             "id": "omiai",
             "name": "お見合い",
             "count": 1,
             "ratio": 0.041666666666666664,
-            "perMatch": 0.5
+            "perMatch": 0.16666666666666666
           },
           {
             "id": "serve_miss",
             "name": "サーブミス",
             "count": 3,
             "ratio": 0.125,
-            "perMatch": 1.5
+            "perMatch": 0.5
           },
           {
             "id": "receive_miss",
             "name": "レシーブミス",
             "count": 7,
             "ratio": 0.2916666666666667,
-            "perMatch": 3.5
+            "perMatch": 1.1666666666666667
           },
           {
             "id": "pass_miss",
@@ -446,28 +446,28 @@
       },
       "opponentMistakes": {
         "total": 30,
-        "perMatchTotal": 30.0,
+        "perMatchTotal": 10.0,
         "items": [
           {
             "id": "dori",
             "name": "ドリ",
             "count": 3,
             "ratio": 0.1,
-            "perMatch": 3.0
+            "perMatch": 1.0
           },
           {
             "id": "uchikomi",
             "name": "打ち込み",
             "count": 7,
             "ratio": 0.23333333333333334,
-            "perMatch": 7.0
+            "perMatch": 2.3333333333333335
           },
           {
             "id": "out",
             "name": "アウト",
             "count": 2,
             "ratio": 0.06666666666666667,
-            "perMatch": 2.0
+            "perMatch": 0.6666666666666666
           },
           {
             "id": "omiai",
@@ -481,21 +481,21 @@
             "name": "サーブミス",
             "count": 13,
             "ratio": 0.43333333333333335,
-            "perMatch": 13.0
+            "perMatch": 4.333333333333333
           },
           {
             "id": "receive_miss",
             "name": "レシーブミス",
             "count": 4,
             "ratio": 0.13333333333333333,
-            "perMatch": 4.0
+            "perMatch": 1.3333333333333333
           },
           {
             "id": "pass_miss",
             "name": "パスミス",
             "count": 1,
             "ratio": 0.03333333333333333,
-            "perMatch": 1.0
+            "perMatch": 0.3333333333333333
           }
         ]
       },
@@ -699,56 +699,56 @@
       },
       "opponentMistakes": {
         "total": 24,
-        "perMatchTotal": 24.0,
+        "perMatchTotal": 8.0,
         "items": [
           {
             "id": "dori",
             "name": "ドリ",
             "count": 4,
             "ratio": 0.16666666666666666,
-            "perMatch": 4.0
+            "perMatch": 1.3333333333333333
           },
           {
             "id": "uchikomi",
             "name": "打ち込み",
             "count": 3,
             "ratio": 0.125,
-            "perMatch": 3.0
+            "perMatch": 1.0
           },
           {
             "id": "out",
             "name": "アウト",
             "count": 5,
             "ratio": 0.20833333333333334,
-            "perMatch": 5.0
+            "perMatch": 1.6666666666666667
           },
           {
             "id": "omiai",
             "name": "お見合い",
             "count": 2,
             "ratio": 0.08333333333333333,
-            "perMatch": 2.0
+            "perMatch": 0.6666666666666666
           },
           {
             "id": "serve_miss",
             "name": "サーブミス",
             "count": 2,
             "ratio": 0.08333333333333333,
-            "perMatch": 2.0
+            "perMatch": 0.6666666666666666
           },
           {
             "id": "receive_miss",
             "name": "レシーブミス",
             "count": 6,
             "ratio": 0.25,
-            "perMatch": 6.0
+            "perMatch": 2.0
           },
           {
             "id": "pass_miss",
             "name": "パスミス",
             "count": 2,
             "ratio": 0.08333333333333333,
-            "perMatch": 2.0
+            "perMatch": 0.6666666666666666
           }
         ]
       },
@@ -951,28 +951,28 @@
       },
       "opponentMistakes": {
         "total": 16,
-        "perMatchTotal": 16.0,
+        "perMatchTotal": 5.333333333333333,
         "items": [
           {
             "id": "dori",
             "name": "ドリ",
             "count": 4,
             "ratio": 0.25,
-            "perMatch": 4.0
+            "perMatch": 1.3333333333333333
           },
           {
             "id": "uchikomi",
             "name": "打ち込み",
             "count": 1,
             "ratio": 0.0625,
-            "perMatch": 1.0
+            "perMatch": 0.3333333333333333
           },
           {
             "id": "out",
             "name": "アウト",
             "count": 3,
             "ratio": 0.1875,
-            "perMatch": 3.0
+            "perMatch": 1.0
           },
           {
             "id": "omiai",
@@ -986,14 +986,14 @@
             "name": "サーブミス",
             "count": 5,
             "ratio": 0.3125,
-            "perMatch": 5.0
+            "perMatch": 1.6666666666666667
           },
           {
             "id": "receive_miss",
             "name": "レシーブミス",
             "count": 3,
             "ratio": 0.1875,
-            "perMatch": 3.0
+            "perMatch": 1.0
           },
           {
             "id": "pass_miss",
@@ -1206,21 +1206,21 @@
       },
       "opponentMistakes": {
         "total": 16,
-        "perMatchTotal": 16.0,
+        "perMatchTotal": 5.333333333333333,
         "items": [
           {
             "id": "dori",
             "name": "ドリ",
             "count": 3,
             "ratio": 0.1875,
-            "perMatch": 3.0
+            "perMatch": 1.0
           },
           {
             "id": "uchikomi",
             "name": "打ち込み",
             "count": 3,
             "ratio": 0.1875,
-            "perMatch": 3.0
+            "perMatch": 1.0
           },
           {
             "id": "out",
@@ -1241,21 +1241,21 @@
             "name": "サーブミス",
             "count": 3,
             "ratio": 0.1875,
-            "perMatch": 3.0
+            "perMatch": 1.0
           },
           {
             "id": "receive_miss",
             "name": "レシーブミス",
             "count": 5,
             "ratio": 0.3125,
-            "perMatch": 5.0
+            "perMatch": 1.6666666666666667
           },
           {
             "id": "pass_miss",
             "name": "パスミス",
             "count": 2,
             "ratio": 0.125,
-            "perMatch": 2.0
+            "perMatch": 0.6666666666666666
           }
         ]
       },
@@ -1458,28 +1458,28 @@
       },
       "opponentMistakes": {
         "total": 24,
-        "perMatchTotal": 24.0,
+        "perMatchTotal": 8.0,
         "items": [
           {
             "id": "dori",
             "name": "ドリ",
             "count": 1,
             "ratio": 0.041666666666666664,
-            "perMatch": 1.0
+            "perMatch": 0.3333333333333333
           },
           {
             "id": "uchikomi",
             "name": "打ち込み",
             "count": 2,
             "ratio": 0.08333333333333333,
-            "perMatch": 2.0
+            "perMatch": 0.6666666666666666
           },
           {
             "id": "out",
             "name": "アウト",
             "count": 5,
             "ratio": 0.20833333333333334,
-            "perMatch": 5.0
+            "perMatch": 1.6666666666666667
           },
           {
             "id": "omiai",
@@ -1493,21 +1493,21 @@
             "name": "サーブミス",
             "count": 2,
             "ratio": 0.08333333333333333,
-            "perMatch": 2.0
+            "perMatch": 0.6666666666666666
           },
           {
             "id": "receive_miss",
             "name": "レシーブミス",
             "count": 10,
             "ratio": 0.4166666666666667,
-            "perMatch": 10.0
+            "perMatch": 3.3333333333333335
           },
           {
             "id": "pass_miss",
             "name": "パスミス",
             "count": 4,
             "ratio": 0.16666666666666666,
-            "perMatch": 4.0
+            "perMatch": 1.3333333333333333
           }
         ]
       },
@@ -1709,28 +1709,28 @@
       },
       "opponentMistakes": {
         "total": 21,
-        "perMatchTotal": 21.0,
+        "perMatchTotal": 7.0,
         "items": [
           {
             "id": "dori",
             "name": "ドリ",
             "count": 5,
             "ratio": 0.23809523809523808,
-            "perMatch": 5.0
+            "perMatch": 1.6666666666666667
           },
           {
             "id": "uchikomi",
             "name": "打ち込み",
             "count": 5,
             "ratio": 0.23809523809523808,
-            "perMatch": 5.0
+            "perMatch": 1.6666666666666667
           },
           {
             "id": "out",
             "name": "アウト",
             "count": 1,
             "ratio": 0.047619047619047616,
-            "perMatch": 1.0
+            "perMatch": 0.3333333333333333
           },
           {
             "id": "omiai",
@@ -1744,21 +1744,21 @@
             "name": "サーブミス",
             "count": 3,
             "ratio": 0.14285714285714285,
-            "perMatch": 3.0
+            "perMatch": 1.0
           },
           {
             "id": "receive_miss",
             "name": "レシーブミス",
             "count": 5,
             "ratio": 0.23809523809523808,
-            "perMatch": 5.0
+            "perMatch": 1.6666666666666667
           },
           {
             "id": "pass_miss",
             "name": "パスミス",
             "count": 2,
             "ratio": 0.09523809523809523,
-            "perMatch": 2.0
+            "perMatch": 0.6666666666666666
           }
         ]
       },
@@ -1959,14 +1959,14 @@
       },
       "opponentMistakes": {
         "total": 15,
-        "perMatchTotal": 15.0,
+        "perMatchTotal": 5.0,
         "items": [
           {
             "id": "dori",
             "name": "ドリ",
             "count": 1,
             "ratio": 0.06666666666666667,
-            "perMatch": 1.0
+            "perMatch": 0.3333333333333333
           },
           {
             "id": "uchikomi",
@@ -1980,7 +1980,7 @@
             "name": "アウト",
             "count": 4,
             "ratio": 0.26666666666666666,
-            "perMatch": 4.0
+            "perMatch": 1.3333333333333333
           },
           {
             "id": "omiai",
@@ -1994,21 +1994,21 @@
             "name": "サーブミス",
             "count": 4,
             "ratio": 0.26666666666666666,
-            "perMatch": 4.0
+            "perMatch": 1.3333333333333333
           },
           {
             "id": "receive_miss",
             "name": "レシーブミス",
             "count": 1,
             "ratio": 0.06666666666666667,
-            "perMatch": 1.0
+            "perMatch": 0.3333333333333333
           },
           {
             "id": "pass_miss",
             "name": "パスミス",
             "count": 5,
             "ratio": 0.3333333333333333,
-            "perMatch": 5.0
+            "perMatch": 1.6666666666666667
           }
         ]
       },
@@ -2210,28 +2210,28 @@
       },
       "opponentMistakes": {
         "total": 20,
-        "perMatchTotal": 20.0,
+        "perMatchTotal": 10.0,
         "items": [
           {
             "id": "dori",
             "name": "ドリ",
             "count": 2,
             "ratio": 0.1,
-            "perMatch": 2.0
+            "perMatch": 1.0
           },
           {
             "id": "uchikomi",
             "name": "打ち込み",
             "count": 2,
             "ratio": 0.1,
-            "perMatch": 2.0
+            "perMatch": 1.0
           },
           {
             "id": "out",
             "name": "アウト",
             "count": 8,
             "ratio": 0.4,
-            "perMatch": 8.0
+            "perMatch": 4.0
           },
           {
             "id": "omiai",
@@ -2245,21 +2245,21 @@
             "name": "サーブミス",
             "count": 2,
             "ratio": 0.1,
-            "perMatch": 2.0
+            "perMatch": 1.0
           },
           {
             "id": "receive_miss",
             "name": "レシーブミス",
             "count": 4,
             "ratio": 0.2,
-            "perMatch": 4.0
+            "perMatch": 2.0
           },
           {
             "id": "pass_miss",
             "name": "パスミス",
             "count": 2,
             "ratio": 0.1,
-            "perMatch": 2.0
+            "perMatch": 1.0
           }
         ]
       },
@@ -2464,28 +2464,28 @@
       },
       "opponentMistakes": {
         "total": 21,
-        "perMatchTotal": 10.5,
+        "perMatchTotal": 7.0,
         "items": [
           {
             "id": "dori",
             "name": "ドリ",
             "count": 6,
             "ratio": 0.2857142857142857,
-            "perMatch": 3.0
+            "perMatch": 2.0
           },
           {
             "id": "uchikomi",
             "name": "打ち込み",
             "count": 2,
             "ratio": 0.09523809523809523,
-            "perMatch": 1.0
+            "perMatch": 0.6666666666666666
           },
           {
             "id": "out",
             "name": "アウト",
             "count": 5,
             "ratio": 0.23809523809523808,
-            "perMatch": 2.5
+            "perMatch": 1.6666666666666667
           },
           {
             "id": "omiai",
@@ -2499,14 +2499,14 @@
             "name": "サーブミス",
             "count": 3,
             "ratio": 0.14285714285714285,
-            "perMatch": 1.5
+            "perMatch": 1.0
           },
           {
             "id": "receive_miss",
             "name": "レシーブミス",
             "count": 5,
             "ratio": 0.23809523809523808,
-            "perMatch": 2.5
+            "perMatch": 1.6666666666666667
           },
           {
             "id": "pass_miss",
@@ -2970,28 +2970,28 @@
       },
       "opponentMistakes": {
         "total": 18,
-        "perMatchTotal": 9.0,
+        "perMatchTotal": 6.0,
         "items": [
           {
             "id": "dori",
             "name": "ドリ",
             "count": 4,
             "ratio": 0.2222222222222222,
-            "perMatch": 2.0
+            "perMatch": 1.3333333333333333
           },
           {
             "id": "uchikomi",
             "name": "打ち込み",
             "count": 3,
             "ratio": 0.16666666666666666,
-            "perMatch": 1.5
+            "perMatch": 1.0
           },
           {
             "id": "out",
             "name": "アウト",
             "count": 2,
             "ratio": 0.1111111111111111,
-            "perMatch": 1.0
+            "perMatch": 0.6666666666666666
           },
           {
             "id": "omiai",
@@ -3005,21 +3005,21 @@
             "name": "サーブミス",
             "count": 4,
             "ratio": 0.2222222222222222,
-            "perMatch": 2.0
+            "perMatch": 1.3333333333333333
           },
           {
             "id": "receive_miss",
             "name": "レシーブミス",
             "count": 2,
             "ratio": 0.1111111111111111,
-            "perMatch": 1.0
+            "perMatch": 0.6666666666666666
           },
           {
             "id": "pass_miss",
             "name": "パスミス",
             "count": 3,
             "ratio": 0.16666666666666666,
-            "perMatch": 1.5
+            "perMatch": 1.0
           }
         ]
       },
