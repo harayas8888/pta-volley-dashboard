@@ -71,12 +71,12 @@ export default function SchoolPage({ meta, schools, matches, param }) {
                 <>
                   <RadarChartCard data={opp.items} color={COLORS.navy} seriesName="凡ミスの割合" height={300} />
                   <table className="mini-table">
-                    <thead><tr><th>種類</th><th>件数</th><th>構成比</th><th>1試合平均</th></tr></thead>
+                    <thead><tr><th>種類</th><th>件数</th><th>構成比</th><th><span className="per-set-label">1セット平均</span></th></tr></thead>
                     <tbody>
                       {opp.items.map((it) => (
-                        <tr key={it.id}><th scope="row">{it.name}</th><td>{it.count}</td><td>{fmtPct(it.ratio)}</td><td>{fmtAvg(it.perMatch)}</td></tr>
+                        <tr key={it.id}><th scope="row">{it.name}</th><td>{it.count}</td><td>{fmtPct(it.ratio)}</td><td><span className="per-set-value">{fmtAvg(it.perMatch)}</span></td></tr>
                       ))}
-                      <tr className="total-row"><th scope="row">合計</th><td>{opp.total}</td><td>100%</td><td>{fmtAvg(opp.perMatchTotal)}</td></tr>
+                      <tr className="total-row"><th scope="row">合計</th><td>{opp.total}</td><td>100%</td><td><span className="per-set-value">{fmtAvg(opp.perMatchTotal)}</span></td></tr>
                     </tbody>
                   </table>
                 </>

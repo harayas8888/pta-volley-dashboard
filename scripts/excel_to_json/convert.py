@@ -259,16 +259,25 @@ def build_team(matches, rallies, mistake_names):
         })
     n = len(per)
     set_count = sum(len(m["sets"]) for m in matches)
+    recent_matches = matches[-3:]
+    recent_set_count = sum(len(m["sets"]) for m in recent_matches)
     summary = []
     for name in mistake_names:
         mid = MISTAKE_IDS.get(name, name)
         series = [p["mistakes"][mid] for p in per]
         total = sum(series)
+        recent3_avg = sum(series[-3:]) / recent_set_count if recent_set_count else None
+        diff_from_prev = None
+        if n >= 2:
+            previous_sets = len(matches[-2]["sets"])
+            latest_sets = len(matches[-1]["sets"])
+            if previous_sets and latest_sets:
+                diff_from_prev = series[-1] / latest_sets - series[-2] / previous_sets
         summary.append({
             "id": mid, "name": name, "total": total, "perMatch": mean(series),
             "perSet": (total / set_count) if set_count else None,
-            "recent3Avg": mean(series[-3:]),                                   # 直近3試合(3試合未満なら有る分)
-            "diffFromPrev": (series[-1] - series[-2]) if n >= 2 else None,     # 最新試合 − その1つ前
+            "recent3Avg": recent3_avg,
+            "diffFromPrev": diff_from_prev,
         })
     # 順位: 件数の多い順。同数は表の上にある方を上位(重複順位は作らない)
     order = sorted(range(len(summary)), key=lambda i: (-summary[i]["total"], i))
@@ -350,8 +359,8 @@ def verify(wb, rep, matches, rallies, overall, team, schools, school_sheets, mis
         r = 8 + k
         rep.check(f"自チーム {s['name']} 累計", T.cell(r, 2).value, s["total"])
         rep.check(f"自チーム {s['name']} 1セット平均", T.cell(r, 3).value, s["perSet"])
-        rep.check(f"自チーム {s['name']} 直近3試合平均", T.cell(r, 4).value, s["recent3Avg"])
-        rep.check(f"自チーム {s['name']} 前試合比", T.cell(r, 5).value, s["diffFromPrev"])
+        rep.check(f"自チーム {s['name']} 直近3試合の1セット平均", T.cell(r, 4).value, s["recent3Avg"])
+        rep.check(f"自チーム {s['name']} 前試合比増減(1セット平均)", T.cell(r, 5).value, s["diffFromPrev"])
     rep.check("自チーム 総ミス累計", T["B15"].value, team["totals"]["mistakes"])
     ranked = team["rankedIds"]
     name_of = {s["id"]: s for s in team["mistakes"]}
@@ -383,7 +392,7 @@ def verify(wb, rep, matches, rallies, overall, team, schools, school_sheets, mis
         for i, it in enumerate(opp["items"]):
             rep.check(f"{label} 相手ミス件数 {it['name']}", ws.cell(48 + i, 5).value, it["count"])
             rep.check(f"{label} 相手ミス構成比 {it['name']}", ws.cell(48 + i, 4).value if opp["total"] else 0, it["ratio"] if opp["total"] else 0)
-            rep.check(f"{label} 相手ミス1試合平均 {it['name']}", ws.cell(48 + i, 6).value, it["perMatch"])
+            rep.check(f"{label} 相手ミス1セット平均 {it['name']}", ws.cell(48 + i, 6).value, it["perMatch"])
         rep.check(f"{label} 相手ミス母数", ws["E55"].value, opp["total"])
         # 最多コース1〜3位(Excelは「名称(0.0%)」の文字列)
         for blk, col, nm in ((scores, 3, "得点"), (losses, 9, "失点")):

@@ -20,6 +20,13 @@ from decimal import Decimal, ROUND_HALF_UP
 def half_up(x, d):
     return str(Decimal(repr(float(x))).quantize(Decimal(1).scaleb(-d), rounding=ROUND_HALF_UP))
 
+def signed_avg(x):
+    if x in (None, "", "-"): return "—"
+    x = float(x)
+    if x == 0: return "±0"
+    value = half_up(abs(x),1).removesuffix(".0")
+    return ("+" if x > 0 else "−") + value
+
 def pct(v, d=1):
     return "—" if v in (None, "", "-") else f"{half_up(Decimal(repr(float(v))) * 100, d)}%"
 
@@ -77,12 +84,13 @@ with sync_playwright() as p:
             eq(f"{name} ヒートマップ {cname}", txt(cell.locator(".court-ratio")), pct(ratio))
             eq(f"{name} 件数 {cname}", txt(cell.locator(".court-count")), f"{ws.cell(21+i,5).value}件")
         trs = pg.locator(".mini-table tbody tr").all()
+        eq(f"{name} 凡ミス平均ラベル", txt(pg.locator(".mini-table thead th").nth(3)), "1セット平均")
         for i in range(7):
             tds = [txt(c) for c in trs[i].locator("th,td").all()]
             eq(f"{name} 凡ミス名 {i}", tds[0], ws.cell(48 + i, 2).value)
             eq(f"{name} 凡ミス件数 {tds[0]}", tds[1], ws.cell(48 + i, 5).value)
             eq(f"{name} 凡ミス構成比 {tds[0]}", tds[2], pct(ws.cell(48 + i, 4).value))
-            eq(f"{name} 凡ミス1試合平均 {tds[0]}", tds[3], half_up(ws.cell(48+i,6).value,1))
+            eq(f"{name} 凡ミス1セット平均 {tds[0]}", tds[3], half_up(ws.cell(48+i,6).value,1))
         memo_s, memo_l = ws["B39"].value, ws["H39"].value
         memos = pg.locator(".memo-grid .memo-text").all_inner_texts()
         want = [m for m in (memo_s, memo_l) if m]
@@ -90,7 +98,7 @@ with sync_playwright() as p:
         # 失点ヒートマップは表示しない
         eq(f"{name} ヒートマップは得点のみ(1枚)", pg.locator(".court").count(), 1)
 
-    school_names = [pg.locator(".st-name").nth(i).inner_text().replace("›", "").strip() for i in range(10)]
+    school_names = [pg.locator(".st-name").nth(i).inner_text().replace("›", "").strip() for i in range(pg.locator(".st-name").count())]
     for n in school_names:
         school_check(n, wb[n])
     # --- ドロップダウンで切り替え
@@ -112,9 +120,12 @@ with sync_playwright() as p:
         dds = [txt(x) for x in c.locator("dd").all()]
         eq(f"自チーム {nm} 平均の表示ラベル", txt(c.locator("dt").nth(0)), "1セット平均")
         eq(f"自チーム {nm} 1セット平均", dds[0], half_up(T.cell(r,3).value,1))
-        eq(f"自チーム {nm} 直近3試合平均", dds[1], half_up(T.cell(r,4).value,1))
+        eq(f"自チーム {nm} 直近3試合ラベル", txt(c.locator("dt").nth(1)), "直近3試合の1セット平均")
+        eq(f"自チーム {nm} 直近3試合の1セット平均", dds[1], half_up(T.cell(r,4).value,1))
+        eq(f"自チーム {nm} 前試合比ラベル", txt(c.locator("dt").nth(2)), "前試合比増減（1セット平均）")
         d = T.cell(r, 5).value
-        eq(f"自チーム {nm} 前試合比", dds[2].replace("▲","").replace("▼","").replace("−"," ").replace(" ","").replace("±","±").replace("－",""), (f"{d:+d}" if d else "±0").replace("-", ""))
+        actual_delta = "±0" if d == 0 else dds[2].replace("▲", "").replace("▼", "").replace(" ", "").replace("－", "−")
+        eq(f"自チーム {nm} 前試合比増減(1セット平均)", actual_delta, signed_avg(d))
     # 推移グラフの系列数(試合数が増えても自動反映される構造:折れ線7本)
     eq("推移グラフの折れ線数", pg.locator(".recharts-line").count(), 7)
     b.close()

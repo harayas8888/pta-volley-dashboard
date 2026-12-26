@@ -458,8 +458,8 @@
       "total": 42,
       "perMatch": 2.8,
       "perSet": 1.1666666666666667,
-      "recent3Avg": 0.6666666666666666,
-      "diffFromPrev": -1,
+      "recent3Avg": 0.5,
+      "diffFromPrev": -1.0,
       "rank": 3,
       "ratio": 0.17721518987341772
     },
@@ -469,8 +469,8 @@
       "total": 39,
       "perMatch": 2.6,
       "perSet": 1.0833333333333333,
-      "recent3Avg": 0.3333333333333333,
-      "diffFromPrev": 1,
+      "recent3Avg": 0.25,
+      "diffFromPrev": 0.5,
       "rank": 4,
       "ratio": 0.16455696202531644
     },
@@ -480,8 +480,8 @@
       "total": 26,
       "perMatch": 1.7333333333333334,
       "perSet": 0.7222222222222222,
-      "recent3Avg": 1.0,
-      "diffFromPrev": 1,
+      "recent3Avg": 0.75,
+      "diffFromPrev": 0.5,
       "rank": 6,
       "ratio": 0.10970464135021098
     },
@@ -491,8 +491,8 @@
       "total": 11,
       "perMatch": 0.7333333333333333,
       "perSet": 0.3055555555555556,
-      "recent3Avg": 1.0,
-      "diffFromPrev": 3,
+      "recent3Avg": 0.75,
+      "diffFromPrev": 1.5,
       "rank": 7,
       "ratio": 0.046413502109704644
     },
@@ -502,8 +502,8 @@
       "total": 47,
       "perMatch": 3.1333333333333333,
       "perSet": 1.3055555555555556,
-      "recent3Avg": 2.0,
-      "diffFromPrev": -4,
+      "recent3Avg": 1.5,
+      "diffFromPrev": -4.0,
       "rank": 1,
       "ratio": 0.19831223628691982
     },
@@ -513,8 +513,8 @@
       "total": 44,
       "perMatch": 2.933333333333333,
       "perSet": 1.2222222222222223,
-      "recent3Avg": 2.0,
-      "diffFromPrev": 0,
+      "recent3Avg": 1.5,
+      "diffFromPrev": -1.0,
       "rank": 2,
       "ratio": 0.18565400843881857
     },
@@ -524,8 +524,8 @@
       "total": 28,
       "perMatch": 1.8666666666666667,
       "perSet": 0.7777777777777778,
-      "recent3Avg": 0.6666666666666666,
-      "diffFromPrev": 2,
+      "recent3Avg": 0.5,
+      "diffFromPrev": 1.0,
       "rank": 5,
       "ratio": 0.11814345991561181
     }

@@ -13,8 +13,9 @@ export const fmtAvg = (v) => fmtNum(v, 1)
 
 export function fmtSigned(v) {
   if (v == null) return DASH
-  if (v > 0) return `+${v}`
-  if (v < 0) return `−${Math.abs(v)}`
+  const magnitude = roundHalfUp(Math.abs(v), 1).replace(/\.0$/, '')
+  if (v > 0) return `+${magnitude}`
+  if (v < 0) return `−${magnitude}`
   return '±0'
 }
 
