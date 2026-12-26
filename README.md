@@ -27,20 +27,24 @@ npm run preview      # ビルド結果の確認
 
 ## 2. データ更新手順(Excelを更新したとき)
 
+開始前に `main` ブランチで作業ツリーがクリーンであることを確認します。未コミットの変更があれば、先に整理してください。
+
 1. Excelに新しい試合データを取り込み、**Excelで開いて上書き保存**する(計算結果がファイルに保存されている必要があります)。
 2. Excelを `data-source/` に置く(例: `data-source/東陵中PTAバレー分析レポート2027.xlsx`)。
-3. 変換プログラムを実行する。
+3. VS CodeのCopilotチャットから、Excelの構成確認と変換を個別に依頼する。変換コマンドは次のとおりです。
    ```bash
    pip install openpyxl          # 初回のみ
    python scripts/excel_to_json/convert.py data-source/東陵中PTAバレー分析レポート2027.xlsx
    ```
-4. 画面に出る結果を確認する。
+4. Copilotチャットで変換結果とExcelとの照合結果を確認する。
    - `照合件数 N / 不一致 0` → Excelの数値とJSONが一致しています。**不一致があるとエラー終了**します。
    - `[注意]` → データ整合性の警告(内訳が空のラリー、セットスコア不一致など)。Excelを直して再実行してください。
    - `scripts/excel_to_json/out/memo_review.txt` → **公開前に傾向メモを必ず目視確認**(人名らしい表現は★で表示)。
-5. `public/data/` のJSONが更新されます。
-6. GitHubへ反映する(`git add public/data && git commit -m "データ更新" && git push`)。
+5. Gitの変更一覧と差分を確認し、元Excelや個人情報、今回の更新と無関係な変更が含まれていないことを確認する。元ExcelはGitHubへ登録しません。
+6. Copilotチャットで対象となる変更済みJSONだけをステージし、ステージ済み差分を確認する。コミットとプッシュはそれぞれ明示的に依頼し、確認を分けて行います。
 7. `main` ブランチへプッシュすると、GitHub Actionsが自動でビルド・公開します(数分かかる場合があります)。
+
+**安全確認**: 変換後の変更に `public/data/` 内のJSON以外や予期しない差分があれば、ステージせず原因を確認してください。ステージ済みファイルも今回変更したJSONだけであることを確認します。
 
 初回のみ、GitHubリポジトリの **Settings → Pages → Build and deployment → Source** で **GitHub Actions** を選択してください。公開URLは `https://<GitHubユーザー名>.github.io/pta-volley-dashboard/` です。
 
