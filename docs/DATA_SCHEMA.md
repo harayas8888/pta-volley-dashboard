@@ -52,7 +52,8 @@
 ## team.json(自チームデータ)
 - `matches[]`(試合順=取込順): `id, order, date, school, result(win|loss|draw), scoreText, pointsFor, pointsAgainst, mistakes{ミスid:件数}, mistakeTotal, opponentMistakes{…}, opponentMistakeTotal`
   → **試合を追加すると行が増えるだけで、推移グラフに自動反映**されます。
-- `mistakes[]`: Excelと同じ集計。`id, name, total, perMatch, recent3Avg, diffFromPrev, rank, ratio`
+- `mistakes[]`: Excelと同じ集計。`id, name, total, perMatch, perSet, recent3Avg, diffFromPrev, rank, ratio`
+  - `perMatch`: 1試合あたりの平均 / `perSet`: 1セットあたりの平均(総ミス件数 ÷ 総セット数。総セット数0なら `null`)
   - `recent3Avg`: 直近最大3試合の平均 / `diffFromPrev`: 最新−1つ前(2試合未満は `null`) / `rank`: 重複しない1〜7位
 - `rankedIds[]`: 件数降順のミスid(同数はExcelの表順)
 - `recentMatchIds[]`: 直近3試合の試合ID

@@ -52,7 +52,7 @@ export default function TeamPage({ meta, team }) {
                 </header>
                 <p className="mistake-total">{m.total}<small>件(累計)</small></p>
                 <dl>
-                  <div><dt>1試合平均</dt><dd>{fmtAvg(m.perMatch)}</dd></div>
+                  <div><dt>1セット平均</dt><dd>{fmtAvg(m.perSet)}</dd></div>
                   <div><dt>直近3試合平均</dt><dd>{fmtAvg(m.recent3Avg)}</dd></div>
                   <div><dt>前試合比</dt><dd><Delta value={m.diffFromPrev} /></dd></div>
                 </dl>

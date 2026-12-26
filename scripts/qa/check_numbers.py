@@ -110,7 +110,8 @@ with sync_playwright() as p:
         r = 8 + k; nm = T.cell(r, 1).value; c = cards[nm]
         eq(f"自チーム {nm} 累計", re.sub(r"\D", "", txt(c.locator(".mistake-total"))), T.cell(r, 2).value)
         dds = [txt(x) for x in c.locator("dd").all()]
-        eq(f"自チーム {nm} 1試合平均", dds[0], half_up(T.cell(r,3).value,1))
+        eq(f"自チーム {nm} 平均の表示ラベル", txt(c.locator("dt").nth(0)), "1セット平均")
+        eq(f"自チーム {nm} 1セット平均", dds[0], half_up(T.cell(r,3).value,1))
         eq(f"自チーム {nm} 直近3試合平均", dds[1], half_up(T.cell(r,4).value,1))
         d = T.cell(r, 5).value
         eq(f"自チーム {nm} 前試合比", dds[2].replace("▲","").replace("▼","").replace("−"," ").replace(" ","").replace("±","±").replace("－",""), (f"{d:+d}" if d else "±0").replace("-", ""))

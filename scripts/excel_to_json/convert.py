@@ -258,12 +258,15 @@ def build_team(matches, rallies, mistake_names):
             "opponentMistakes": opp, "opponentMistakeTotal": sum(opp.values()),
         })
     n = len(per)
+    set_count = sum(len(m["sets"]) for m in matches)
     summary = []
     for name in mistake_names:
         mid = MISTAKE_IDS.get(name, name)
         series = [p["mistakes"][mid] for p in per]
+        total = sum(series)
         summary.append({
-            "id": mid, "name": name, "total": sum(series), "perMatch": mean(series),
+            "id": mid, "name": name, "total": total, "perMatch": mean(series),
+            "perSet": (total / set_count) if set_count else None,
             "recent3Avg": mean(series[-3:]),                                   # 直近3試合(3試合未満なら有る分)
             "diffFromPrev": (series[-1] - series[-2]) if n >= 2 else None,     # 最新試合 − その1つ前
         })
@@ -346,7 +349,7 @@ def verify(wb, rep, matches, rallies, overall, team, schools, school_sheets, mis
     for k, s in enumerate(team["mistakes"]):
         r = 8 + k
         rep.check(f"自チーム {s['name']} 累計", T.cell(r, 2).value, s["total"])
-        rep.check(f"自チーム {s['name']} 1試合平均", T.cell(r, 3).value, s["perMatch"])
+        rep.check(f"自チーム {s['name']} 1セット平均", T.cell(r, 3).value, s["perSet"])
         rep.check(f"自チーム {s['name']} 直近3試合平均", T.cell(r, 4).value, s["recent3Avg"])
         rep.check(f"自チーム {s['name']} 前試合比", T.cell(r, 5).value, s["diffFromPrev"])
     rep.check("自チーム 総ミス累計", T["B15"].value, team["totals"]["mistakes"])
