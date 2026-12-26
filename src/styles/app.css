@@ -79,6 +79,8 @@ button, select { font: inherit; color: inherit; }
 @media (min-width: 640px) { .stat-grid { grid-template-columns: repeat(3, 1fr); } .stat-grid-5 { grid-template-columns: repeat(5, 1fr); } }
 @media (min-width: 900px) { .stat-grid:not(.stat-grid-5) { grid-template-columns: repeat(6, 1fr); } .stat-value { font-size: 36px; } }
 @media (max-width: 639px) { .stat-grid-5 .stat:first-child:nth-child(odd):last-child, .stat-grid-5 .stat:last-child:nth-child(odd) { grid-column: span 2; } }
+.stat-average .stat-value { font-size: 36px; white-space: nowrap; }
+@media (min-width: 900px) { .stat-average .stat-value { font-size: 42px; } }
 
 /* ===== 学校別対戦成績 ===== */
 .school-table { display: grid; }

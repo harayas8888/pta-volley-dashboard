@@ -1,7 +1,7 @@
 {
   "title": "東陵中 PTAバレー分析レポート",
   "teamName": "東陵中",
-  "generatedAt": "2026-12-26T20:45:47+09:00",
+  "generatedAt": "2026-12-26T20:58:29+09:00",
   "sourceFile": "東陵中PTAバレー分析レポート2027.xlsx",
   "counts": {
     "matches": 15,
@@ -149,7 +149,7 @@
     "rankTie": "同数のときは一覧の上にある項目を上位とする"
   },
   "checks": {
-    "verified": 1584,
+    "verified": 1585,
     "mismatches": 0,
     "warnings": 0
   }

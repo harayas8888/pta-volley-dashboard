@@ -57,7 +57,8 @@
   - `recent3Avg`: 直近最大3試合のミス合計 ÷ その期間のセット数 / `diffFromPrev`: 最新試合とその1つ前の「1セット平均」の差(2試合未満または対象試合にセットがない場合は `null`) / `rank`: 重複しない1〜7位
 - `rankedIds[]`: 件数降順のミスid(同数はExcelの表順)
 - `recentMatchIds[]`: 直近3試合の試合ID
-- `totals`: `mistakes, mistakesPerMatch, pointsFor, pointsAgainst`
+- `totals`: `mistakes, mistakesPerMatch, mistakesPerSet, pointsFor, pointsAgainst`
+  - `mistakesPerMatch`: 総ミス数 ÷ 試合数 / `mistakesPerSet`: 総ミス数 ÷ 総セット数(総セット数0なら `null`)
 - `opponentMistakeTotal`: 相手チームのミス総数(参考。画面では自チームのミスと混同しないよう非表示)
 
 ## schools.json(学校別データ)

@@ -113,6 +113,10 @@ with sync_playwright() as p:
     # --- 自チーム
     pg.goto(BASE + "#/team"); pg.wait_for_selector(".mistake-card")
     T = wb["自チーム"]
+    summary_card = pg.locator(".stat-average")
+    eq("自チーム 総ミス平均カード ラベル", txt(summary_card.locator(".stat-label")), "総ミス数（1セット平均）")
+    eq("自チーム 総ミス1セット平均", txt(summary_card.locator(".stat-value")), half_up(T["C15"].value,1) + "回")
+    eq("自チーム 総ミス累計 補足", txt(summary_card.locator(".stat-sub")), f"累計 {T['B15'].value}回")
     cards = {txt(c.locator("h3")): c for c in pg.locator(".mistake-card").all()}
     for k in range(7):
         r = 8 + k; nm = T.cell(r, 1).value; c = cards[nm]

@@ -1,6 +1,7 @@
-export default function StatCard({ label, value, unit, sub, tone }) {
+export default function StatCard({ label, value, unit, sub, tone, className = '' }) {
+  const classes = ['stat', tone && `stat-${tone}`, className].filter(Boolean).join(' ')
   return (
-    <div className={`stat ${tone ? `stat-${tone}` : ''}`}>
+    <div className={classes}>
       <span className="stat-label">{label}</span>
       <span className="stat-value">
         {value}

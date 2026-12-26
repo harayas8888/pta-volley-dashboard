@@ -547,6 +547,7 @@
   "totals": {
     "mistakes": 237,
     "mistakesPerMatch": 15.8,
+    "mistakesPerSet": 6.583333333333333,
     "pointsFor": 464,
     "pointsAgainst": 452
   },

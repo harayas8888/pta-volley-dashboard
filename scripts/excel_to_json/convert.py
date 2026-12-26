@@ -292,6 +292,7 @@ def build_team(matches, rallies, mistake_names):
         "rankedIds": [summary[i]["id"] for i in order],
         "recentMatchIds": [p["id"] for p in per[-3:]],
         "totals": {"mistakes": grand, "mistakesPerMatch": (grand / n) if n else None,
+                   "mistakesPerSet": (grand / set_count) if set_count else None,
                    "pointsFor": sum(p["pointsFor"] for p in per), "pointsAgainst": sum(p["pointsAgainst"] for p in per)},
         "opponentMistakeTotal": sum(p["opponentMistakeTotal"] for p in per),
     }
@@ -362,6 +363,7 @@ def verify(wb, rep, matches, rallies, overall, team, schools, school_sheets, mis
         rep.check(f"自チーム {s['name']} 直近3試合の1セット平均", T.cell(r, 4).value, s["recent3Avg"])
         rep.check(f"自チーム {s['name']} 前試合比増減(1セット平均)", T.cell(r, 5).value, s["diffFromPrev"])
     rep.check("自チーム 総ミス累計", T["B15"].value, team["totals"]["mistakes"])
+    rep.check("自チーム 総ミス1セット平均 C15", T["C15"].value, team["totals"]["mistakesPerSet"])
     ranked = team["rankedIds"]
     name_of = {s["id"]: s for s in team["mistakes"]}
     for i in range(len(ranked)):

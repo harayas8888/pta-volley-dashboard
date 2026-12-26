@@ -37,7 +37,7 @@ export default function TeamPage({ meta, team }) {
         <StatCard label="通算得点" value={team.totals.pointsFor} unit="点" tone="blue" />
         <StatCard label="通算失点" value={team.totals.pointsAgainst} unit="点" />
         <StatCard label="得失点差" value={fmtSigned(diff)} tone="orange" />
-        <StatCard label="自チームの総ミス数" value={team.totals.mistakes} unit="回" sub={`1試合平均 ${fmtAvg(team.totals.mistakesPerMatch)}回`} tone="navy" />
+        <StatCard label="総ミス数（1セット平均）" value={fmtAvg(team.totals.mistakesPerSet)} unit="回" sub={`累計 ${team.totals.mistakes}回`} tone="navy" className="stat-average" />
       </div>
 
       <Card tag="自チーム" tagTone="orange" title="ミス分析" subtitle="東陵中自身のミス(相手チームのミスではありません)">
